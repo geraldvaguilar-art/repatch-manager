@@ -132,6 +132,13 @@ class Session(
                     val failedPatches = failed.map { it.first }.toSet()
                     val stillRemaining = remainingPatches.filter { it !in failedPatches }
 
+                    // Repatch: when most patches fail, the patches do not support this app version
+                    // (usually a shared base patch broke). A result with a handful of patches is useless,
+                    // so stop with a clear explanation instead.
+                    if (failedPatches.size * 2 > remainingPatches.size) {
+                        throw UnsupportedAppVersionException(failedPatches.size, remainingPatches.size)
+                    }
+
                     // Nothing would be left to apply or something keeps breaking: give up like upstream does.
                     if (stillRemaining.isEmpty() || attempt >= MAX_ATTEMPTS) {
                         throw failed.first().second
@@ -176,6 +183,12 @@ class Session(
     override fun close() {
         tempDir.deleteRecursively()
     }
+
+    class UnsupportedAppVersionException(failed: Int, total: Int) : Exception(
+        "$failed de $total parches fallaron: los parches que tienes todavía no son compatibles con esta " +
+                "versión de la app. Usa la versión sugerida, espera a que salgan parches nuevos o añade " +
+                "una fuente de parches que ya la soporte. Comprueba también que el APK sea el original y no uno ya parcheado."
+    )
 
     companion object {
         private const val MAX_ATTEMPTS = 5

@@ -166,7 +166,9 @@ class PatcherViewModel(
     var preparedLogUri by mutableStateOf<Uri?>(null)
         private set
 
-    private val logs by savedStateHandle.saveable<MutableList<Pair<LogLevel, String>>> { mutableListOf() }
+    // Repatch: not kept in the saved state. Full logs can be several MB and crash the app with
+    // TransactionTooLargeException when it goes to the background.
+    private val logs = mutableListOf<Pair<LogLevel, String>>()
     private val logger = object : Logger() {
         override fun log(level: LogLevel, message: String) {
             level.androidLog(message)
@@ -320,7 +322,7 @@ class PatcherViewModel(
 
                 is ProgressEvent.Failed -> currentStep.withState(
                     State.FAILED,
-                    message = event.error.stackTrace,
+                    message = event.error.stackTrace.limitStepMessage(),
                     progress = null
                 ).let { step ->
                     if (step.id is StepId.ExecutePatch) step.copy(hide = false) else step
@@ -749,9 +751,19 @@ class PatcherViewModel(
         fun formatLogLine(level: LogLevel, message: String) = "[${level.name}] $message"
 
         fun appendLog(current: String?, line: String): String =
-            current?.takeIf { it.isNotBlank() }
+            (current?.takeIf { it.isNotBlank() }
                 ?.let { "$it\n$line" }
-                ?: line
+                ?: line).limitStepMessage()
+
+        /**
+         * Repatch: steps are kept in the saved state, which Android limits to about 1 MB in total.
+         * Keep only the end of long messages; the full log can still be exported.
+         */
+        private const val MAX_STEP_MESSAGE_LENGTH = 3000
+
+        fun String.limitStepMessage(): String =
+            if (length <= MAX_STEP_MESSAGE_LENGTH) this
+            else "…\n" + takeLast(MAX_STEP_MESSAGE_LENGTH)
 
         fun generateSteps(
             context: Context, selectedApp: SelectedApp, selectedPatches: PatchSelection
