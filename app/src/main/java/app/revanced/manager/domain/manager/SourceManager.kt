@@ -18,6 +18,7 @@ import app.revanced.manager.domain.sources.Source
 import app.revanced.manager.util.simpleMessage
 import app.revanced.manager.util.tag
 import app.revanced.manager.util.toast
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -285,10 +286,30 @@ abstract class SourceManager<DB : SourceManager.DatabaseEntity, LOADED, OUTPUT>(
         ) { it.autoUpdate }
     )
 
+    /**
+     * Checks every remote source for updates without downloading anything.
+     *
+     * @return The names of the sources that have an update available.
+     */
+    suspend fun checkForUpdatesSilently(): List<String> {
+        store.dispatch(Update(checkOnly = true))
+
+        // Actions run in order, so this one runs after the check above finished.
+        val finished = CompletableDeferred<State<LOADED, OUTPUT>>()
+        dispatchAction("Await silent update check") { state ->
+            finished.complete(state)
+            state
+        }
+        val state = finished.await()
+
+        return state.outdatedSources.mapNotNull { uid -> state.sources[uid]?.name }
+    }
+
     private inner class Update(
         private val force: Boolean = false,
         private val redownload: Boolean = false,
         private val showToast: Boolean = false,
+        private val checkOnly: Boolean = false,
         private val predicate: (source: RemoteSource<LOADED>) -> Boolean = { true },
     ) : Action<State<LOADED, OUTPUT>> {
         private suspend fun toast(@StringRes id: Int, vararg args: Any?) =
@@ -299,7 +320,7 @@ abstract class SourceManager<DB : SourceManager.DatabaseEntity, LOADED, OUTPUT>(
         override suspend fun ActionContext.execute(
             current: State<LOADED, OUTPUT>
         ) = supervisorScope {
-            val checkOnly = !force && !networkInfo.isUnmetered()
+            val checkOnly = checkOnly || (!force && !networkInfo.isUnmetered())
 
             val errors = current.updateErrors.toMutableMap()
             val outdated = current.outdatedSources.toMutableSet()

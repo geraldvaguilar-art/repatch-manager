@@ -7,6 +7,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -29,6 +31,15 @@ import app.revanced.manager.ui.component.haptics.HapticRadioButton
 import app.revanced.manager.util.APK_MIMETYPE
 import app.revanced.manager.util.BIN_MIMETYPE
 import app.revanced.manager.util.transparentListItemColors
+
+/**
+ * Repatch: well-known patch sources that can be added with one tap.
+ * Third-party sources are maintained by other people and may not be compatible with this patcher version.
+ */
+private val patchSourcePresets = listOf(
+    "ReVanced" to "https://github.com/ReVanced/revanced-patches",
+    "ReVanced Extended (anddea)" to "https://github.com/anddea/revanced-patches",
+)
 
 private enum class SourceType {
     Local,
@@ -246,8 +257,34 @@ private fun ImportSourceStep(
                     OutlinedTextField(
                         value = remoteUrl,
                         onValueChange = onRemoteUrlChange,
-                        label = { Text(stringResource(strings.import_remote)) }
+                        label = { Text(stringResource(strings.import_remote)) },
+                        supportingText = { Text(stringResource(R.string.remote_source_github_hint)) }
                     )
+                    // Repatch: one-tap presets for well-known patch sources.
+                    if (strings == ImportSourceDialogStrings.PATCHES) {
+                        Text(
+                            text = stringResource(R.string.patch_source_presets),
+                            style = MaterialTheme.typography.labelLarge,
+                            modifier = Modifier.padding(top = 12.dp)
+                        )
+                        Row(
+                            modifier = Modifier.horizontalScroll(rememberScrollState()),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            patchSourcePresets.forEach { (name, url) ->
+                                FilterChip(
+                                    selected = remoteUrl == url,
+                                    onClick = { onRemoteUrlChange(url) },
+                                    label = { Text(name) }
+                                )
+                            }
+                        }
+                        Text(
+                            text = stringResource(R.string.patch_source_presets_warning),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
                 }
                 Column(
                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 5.dp)

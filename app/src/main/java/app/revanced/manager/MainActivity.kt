@@ -1,9 +1,12 @@
 package app.revanced.manager
 
+import android.Manifest
 import android.content.res.Configuration
+import android.os.Build
 import android.os.Bundle
 import android.os.Parcelable
 import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.animation.ExperimentalAnimationApi
@@ -80,6 +83,9 @@ import org.koin.androidx.viewmodel.ext.android.getViewModel as getActivityViewMo
 
 class MainActivity : AppCompatActivity() {
     @ExperimentalAnimationApi
+    private val notificationPermissionLauncher =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -88,6 +94,17 @@ class MainActivity : AppCompatActivity() {
         installSplashScreen()
 
         val vm: MainViewModel = getActivityViewModel()
+
+        // Repatch: ask once for permission to post patch update notifications.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            lifecycleScope.launch {
+                val prefs = vm.prefs
+                if (prefs.patchUpdateNotifications.get() && !prefs.askedNotificationPermission.get()) {
+                    prefs.askedNotificationPermission.update(true)
+                    notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                }
+            }
+        }
 
         setContent {
             val theme by vm.prefs.theme.getAsState()

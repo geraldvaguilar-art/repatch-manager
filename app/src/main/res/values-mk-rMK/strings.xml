@@ -19,16 +19,16 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_back">Здраво! Тоа е новиот</string>
   <string name="onboarding_apps_subtitle">Можете да изберете апликација за закрпување сега или да го направите тоа подоцна</string>
   <string name="onboarding_apps_network_error">Не можеше да се вчитаат закрпите бидејќи мрежата е недостапна или нестабилна. Поврзете се на стабилна мрежа и обидете се повторно.</string>
-  <string name="onboarding_updates_subtitle">Конфигурирајте автоматски ажурирања за да ги одржувате ReVanced Manager и закрпите ажурирани</string>
+  <string name="onboarding_updates_subtitle">Конфигурирајте автоматски ажурирања за да ги одржувате Repatch Manager и закрпите ажурирани</string>
   <string name="banner_sources_not_downloaded_description">Закрпите и преземачите не можеа да бидат преземени за време на поставувањето. Допрете ажурирање за да ги преземете.</string>
-  <string name="onboarding_updates_note">ReVanced Manager ќе се поврзе со %s за да преземе почетни верзии доколку вашиот уред е поврзан на интернет.</string>
+  <string name="onboarding_updates_note">Repatch Manager ќе се поврзе со %s за да преземе почетни верзии доколку вашиот уред е поврзан на интернет.</string>
   <string name="retry">Повторен обид</string>
   <string name="onboarding_skip">Прескокни засега</string>
   <string name="onboarding_recommended_version">Препорачана верзија: %s</string>
   <string name="onboarding_permissions_skip_title">Прескокни дозволи?</string>
   <string name="onboarding_permissions_skip_description">Без потребните дозволи, некои функции може да не работат правилно. Можете да ги доделите подоцна во поставките на апликацијата.</string>
   <string name="onboarding_permissions_skip_anyway">Сепак прескокни</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager има потреба од неколку дозволи за правилно функционирање</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager има потреба од неколку дозволи за правилно функционирање</string>
   <string name="permission_install_apps">Инсталирај непознати апликации</string>
   <string name="permission_install_apps_description">Потребно за инсталирање закрпени апликации</string>
   <string name="permission_notifications">Известувања</string>
@@ -36,8 +36,8 @@ Second \"item\" text"</string>
   <string name="permission_battery">Оптимизација на батерија</string>
   <string name="permission_battery_description">Спречува прекин на закрпувањето во заднина</string>
   <string name="permission_grant">Додели</string>
-  <string name="downloader_host_permission_label">Домаќин за преземање ReVanced Manager</string>
-  <string name="downloader_host_permission_description">Се користи за контрола на пристап до преземачите на ReVanced Manager. Само ReVanced Manager го има ова.</string>
+  <string name="downloader_host_permission_label">Домаќин за преземање Repatch Manager</string>
+  <string name="downloader_host_permission_description">Се користи за контрола на пристап до преземачите на Repatch Manager. Само Repatch Manager го има ова.</string>
   <string name="fab_patch_app">Закрпи апликација</string>
   <string name="fab_add_patches">Додај закрпи</string>
   <string name="new_downloader_notification">Достапен(ни) е(се) нов(и) преземач(и). Кликнете тука за да ги конфигурирате.</string>
@@ -55,13 +55,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">Авто · Користење достапни преземачи</string>
   <string name="apk_source_auto_storage">Авто · Избери од складиште</string>
   <string name="apk_source_downloaded">Веќе преземено</string>
-  <string name="auto_updates_dialog_description">Дали сакате ReVanced Manager периодично да проверува за ажурирања на следните компоненти?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Дали сакате Repatch Manager периодично да проверува за ажурирања на следните компоненти?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced закрпи</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Преземачи</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Преземачи</string>
   <string name="auto_updates_dialog_note">Овие поставки може да се променат подоцна.
 
-    ReVanced Manager ќе се поврзе со %s за да преземе почетни верзии доколку вашиот уред е поврзан на интернет.</string>
+    Repatch Manager ќе се поврзе со %s за да преземе почетни верзии доколку вашиот уред е поврзан на интернет.</string>
   <string name="announcements_filter_tag">Филтрирај по ознака</string>
   <string name="announcements_show_archived">Прикажи архивирани</string>
   <string name="updates_description">Проверете за ажурирања и прегледајте го дневникот на промени</string>
@@ -87,13 +87,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">Избриши избрани апликации</string>
   <string name="downloader_delete_apps_description">Дали сте сигурни дека сакате да ги избришете избраните апликации?</string>
   <string name="downloader_delete_single_description">Дали сте сигурни дека сакате да го избришете \"%s\"?</string>
-  <string name="downloader_settings_no_apps_description">Апликациите преземени преку ReVanced Manager ќе се појават тука.</string>
+  <string name="downloader_settings_no_apps_description">Апликациите преземени преку Repatch Manager ќе се појават тука.</string>
   <string name="downloader_url">URL на преземачот</string>
   <string name="downloader_add">Додај преземач</string>
   <string name="select_downloader_type_dialog_description">Додај нови преземачи од URL или локални датотеки</string>
   <string name="local_downloaders_description">Додај преземачи од локално складирање.</string>
   <string name="remote_downloaders_description">Додај преземачи од URL. Може автоматски да се ажурира.</string>
-  <string name="install_revanced_downloaders">Инсталирајте преземачи за да добиете апликации директно во ReVanced Manager.</string>
+  <string name="install_revanced_downloaders">Инсталирајте преземачи за да добиете апликации директно во Repatch Manager.</string>
   <string name="install_revanced_downloader">Инсталирај ReVanced преземачи</string>
   <string name="cancel_downloader_install_title">Откажи инсталација на преземачи?</string>
   <string name="cancel_downloader_install_description">Инсталацијата на преземачи е во тек. Ако заминете сега, преземањето ќе биде откажано.</string>

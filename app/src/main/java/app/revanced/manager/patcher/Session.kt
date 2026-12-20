@@ -31,6 +31,7 @@ class Session(
     private val input: File,
     private val onEvent: (ProgressEvent) -> Unit,
     private val minLogLevel: LogLevel,
+    private val autoSkipFailedPatches: Boolean = true,
 ) : Closeable {
     private val tempDir = File(cacheDir).resolve("patcher").also { it.mkdirs() }
 
@@ -38,7 +39,8 @@ class Session(
     private suspend fun applyPatchesVerbose(
         patcher: Patcher,
         indices: Map<Patch, Int>,
-        phaseLogger: Logger = logger,
+        phaseLogger: Logger,
+        failed: MutableList<Pair<Patch, Exception>>?,
     ) =
         withContext(
             Dispatchers.Default
@@ -59,6 +61,13 @@ class Session(
                     )
                     phaseLogger.error("${patch.name} failed:")
                     phaseLogger.error(exception.stackTraceToString())
+
+                    // Collect the failure and keep going, so all broken patches are found in a single pass.
+                    if (failed != null) {
+                        failed += patch to exception
+                        return@patcher
+                    }
+
                     throw exception
                 }
 
@@ -70,6 +79,15 @@ class Session(
             }
         }
 
+    private fun createPatcher(patches: PatchList): Patcher = patcher(
+        apkFile = input,
+        temporaryFilesPath = tempDir,
+        frameworkFileDirectory = frameworkDir,
+        aaptBinaryPath = File(aaptPath)
+    ) { _packageName, _version ->
+        patches.toSet()
+    }
+
     suspend fun run(output: File, selectedPatches: PatchList) {
         val indices = HashMap<Patch, Int>(selectedPatches.size)
         selectedPatches.forEachIndexed { idx, patch -> indices[patch] = idx }
@@ -78,23 +96,61 @@ class Session(
         val patchingLogger = logger.forStep(StepId.ExecutePatches, minLogLevel, onEvent)
         val writingLogger = logger.forStep(StepId.WriteAPK, minLogLevel, onEvent)
 
-        val patcher = runStep(StepId.ReadAPK, onEvent) {
+        var remainingPatches = selectedPatches
+
+        var patcher = runStep(StepId.ReadAPK, onEvent) {
             prepareLogger.withJavaLogging {
-                patcher(
-                    apkFile = input,
-                    temporaryFilesPath = tempDir,
-                    frameworkFileDirectory = frameworkDir,
-                    aaptBinaryPath = File(aaptPath)
-                ) { _packageName, _version ->
-                    selectedPatches.toSet()
-                }
+                createPatcher(remainingPatches)
             }
         }
 
         val result = runStep(StepId.ExecutePatches, onEvent) {
             patchingLogger.withJavaLogging {
-                patchingLogger.info("Applying patches...")
-                applyPatchesVerbose(patcher, indices, patchingLogger)
+                val skipped = mutableListOf<Patch>()
+                var attempt = 1
+
+                while (true) {
+                    currentCoroutineContext().ensureActive()
+                    patchingLogger.info(
+                        if (attempt == 1) "Applying patches..."
+                        else "Attempt $attempt: applying ${remainingPatches.size} patches from a clean state..."
+                    )
+
+                    val failed = if (autoSkipFailedPatches) mutableListOf<Pair<Patch, Exception>>() else null
+                    val patchesResult = applyPatchesVerbose(patcher, indices, patchingLogger, failed)
+
+                    if (failed.isNullOrEmpty()) {
+                        if (skipped.isNotEmpty()) {
+                            patchingLogger.warn(
+                                "Done. ${skipped.size} patch(es) failed and were skipped: " +
+                                        skipped.joinToString { it.name.toString() }
+                            )
+                        }
+                        return@withJavaLogging patchesResult
+                    }
+
+                    val failedPatches = failed.map { it.first }.toSet()
+                    val stillRemaining = remainingPatches.filter { it !in failedPatches }
+
+                    // Nothing would be left to apply or something keeps breaking: give up like upstream does.
+                    if (stillRemaining.isEmpty() || attempt >= MAX_ATTEMPTS) {
+                        throw failed.first().second
+                    }
+
+                    failedPatches.forEach {
+                        patchingLogger.warn("Skipping \"${it.name}\" because it failed on this app version.")
+                    }
+                    skipped += failedPatches
+                    remainingPatches = stillRemaining
+                    attempt++
+
+                    // A failed patch may have left half-applied changes behind,
+                    // so start again from the original APK instead of continuing.
+                    patcher = createPatcher(remainingPatches)
+                }
+
+                @Suppress("UNREACHABLE_CODE")
+                error("unreachable")
             }
         }
 
@@ -122,6 +178,8 @@ class Session(
     }
 
     companion object {
+        private const val MAX_ATTEMPTS = 5
+
         operator fun PatchResult.component1() = patch
         operator fun PatchResult.component2() = exception
     }

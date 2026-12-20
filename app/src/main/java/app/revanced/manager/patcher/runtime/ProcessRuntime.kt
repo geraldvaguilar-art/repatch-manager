@@ -155,7 +155,8 @@ class ProcessRuntime(private val context: Context) : Runtime(context) {
                         options[uid].orEmpty()
                     )
                 },
-                minLogLevel = prefs.minPatcherLogLevel.get()
+                minLogLevel = prefs.minPatcherLogLevel.get(),
+                autoSkipFailedPatches = prefs.autoSkipFailedPatches.get(),
             )
 
             binder.start(parameters, eventHandler)

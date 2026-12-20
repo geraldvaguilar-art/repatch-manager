@@ -18,23 +18,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">Кош келиңиз</string>
   <string name="onboarding_welcome_back">Салам! Бул жаңы</string>
   <string name="onboarding_apps_subtitle">Колдонмону азыр жамаачылоо үчүн тандасаңыз болот же кийинчерээк жасай аласыз</string>
-  <string name="onboarding_updates_subtitle">ReVanced Manager жана жамаачыларды жаңыртып туруу үчүн автоматтык жаңыртууларды конфигурациялаңыз</string>
-  <string name="onboarding_updates_note">ReVanced Manager түзмөгүңүз интернетке туташкан болсо, баштапкы версияларды жүктөп алуу үчүн %s менен байланышат.</string>
+  <string name="onboarding_updates_subtitle">Repatch Manager жана жамаачыларды жаңыртып туруу үчүн автоматтык жаңыртууларды конфигурациялаңыз</string>
+  <string name="onboarding_updates_note">Repatch Manager түзмөгүңүз интернетке туташкан болсо, баштапкы версияларды жүктөп алуу үчүн %s менен байланышат.</string>
   <string name="retry">Кайра аракет кылуу</string>
   <string name="onboarding_skip">Азырынча өткөрүп жиберүү</string>
   <string name="onboarding_recommended_version">Сунушталган версия: %s</string>
   <string name="onboarding_permissions_skip_title">Уруксаттарды өткөрүп жибересизби?</string>
   <string name="onboarding_permissions_skip_description">Талап кылынган уруксаттарсыз кээ бир функциялар туура иштебей калышы мүмкүн. Аларды кийинчерээк колдонмо жөндөөлөрүнөн бере аласыз.</string>
   <string name="onboarding_permissions_skip_anyway">Баары бир өткөрүп жиберүү</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager туура иштеши үчүн бир нече уруксаттар керек.</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager туура иштеши үчүн бир нече уруксаттар керек.</string>
   <string name="permission_install_apps">Белгисиз колдонмолорду орнотуу</string>
   <string name="permission_install_apps_description">Оңдолгон колдонмолорду орнотуу үчүн талап кылынат</string>
   <string name="permission_notifications">Эскертмелер</string>
   <string name="permission_battery">Батареяны оптималдаштыруу</string>
   <string name="permission_battery_description">Фондо оңдоонун үзгүлтүккө учурашына жол бербейт</string>
   <string name="permission_grant">Уруксат берүү</string>
-  <string name="downloader_host_permission_label">ReVanced Manager жүктөп алуучу хосту</string>
-  <string name="downloader_host_permission_description">ReVanced Manager жүктөп алуучуларына кирүү мүмкүнчүлүгүн башкаруу үчүн колдонулат. Бул ReVanced Manager гана бар.</string>
+  <string name="downloader_host_permission_label">Repatch Manager жүктөп алуучу хосту</string>
+  <string name="downloader_host_permission_description">Repatch Manager жүктөп алуучуларына кирүү мүмкүнчүлүгүн башкаруу үчүн колдонулат. Бул Repatch Manager гана бар.</string>
   <string name="fab_patch_app">Колдонмону оңдоо</string>
   <string name="fab_add_patches">Оңдоолорду кошуу</string>
   <string name="new_downloader_notification">Жаңы жүктөгүч(төр) жеткиликтүү. Аларды конфигурациялоо үчүн бул жерди басыңыз.</string>
@@ -52,13 +52,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">Авто · Жеткиликтүү жүктөөчүлөрдү колдонуу</string>
   <string name="apk_source_auto_storage">Авто · Сактагычтан тандоо</string>
   <string name="apk_source_downloaded">Буга чейин жүктөлгөн</string>
-  <string name="auto_updates_dialog_description">ReVanced Manager\'дын төмөнкү компоненттер үчүн жаңыртууларды мезгил-мезгили менен текшеришин каалайсызбы?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Repatch Manager\'дын төмөнкү компоненттер үчүн жаңыртууларды мезгил-мезгили менен текшеришин каалайсызбы?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced Патчтары</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Жүктөөчүлөр</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Жүктөөчүлөр</string>
   <string name="auto_updates_dialog_note">Бул жөндөөлөрдү кийинчерээк өзгөртсө болот.
 
-    ReVanced Manager түзмөгүңүз интернетке туташкан болсо, баштапкы версияларды жүктөп алуу үчүн %s менен байланышат.</string>
+    Repatch Manager түзмөгүңүз интернетке туташкан болсо, баштапкы версияларды жүктөп алуу үчүн %s менен байланышат.</string>
   <string name="announcements_filter_tag">Тег боюнча чыпкалоо</string>
   <string name="announcements_show_archived">Архивделгендерди көрсөтүү</string>
   <string name="updates_description">Жаңыртууларды текшерүү жана өзгөрүүлөр журналын көрүү</string>
@@ -84,13 +84,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">Тандалган колдонмолорду жок кылуу</string>
   <string name="downloader_delete_apps_description">Тандалган колдонмолорду жок кылгыңыз келеби?</string>
   <string name="downloader_delete_single_description">\"%s\" файлын чындап эле жок кылгыңыз келеби?</string>
-  <string name="downloader_settings_no_apps_description">ReVanced Manager аркылуу жүктөлгөн колдонмолор бул жерде пайда болот.</string>
+  <string name="downloader_settings_no_apps_description">Repatch Manager аркылуу жүктөлгөн колдонмолор бул жерде пайда болот.</string>
   <string name="downloader_url">Жүктөөчү URL</string>
   <string name="downloader_add">Жүктөөчүнү кошуу</string>
   <string name="select_downloader_type_dialog_description">Жаңы жүктөөчүлөрдү URL же жергиликтүү файлдардан кошуу</string>
   <string name="local_downloaders_description">Жүктөөчүлөрдү жергиликтүү сактагычтан кошуу.</string>
   <string name="remote_downloaders_description">Жүктөөчүлөрдү URL аркылуу кошуу. Автоматтык түрдө жаңыртылышы мүмкүн.</string>
-  <string name="install_revanced_downloaders">Колдонмолорду ReVanced Manager ичинен түз алуу үчүн жүктөгүчтөрдү орнотуңуз.</string>
+  <string name="install_revanced_downloaders">Колдонмолорду Repatch Manager ичинен түз алуу үчүн жүктөгүчтөрдү орнотуңуз.</string>
   <string name="install_revanced_downloader">ReVanced Жүктөгүчтөрүн орнотуу</string>
   <string name="cancel_downloader_install_title">Жүктөгүчтөрдү орнотууну жокко чыгарасызбы?</string>
   <string name="cancel_downloader_install_description">Жүктөгүчтөрдү орнотуу жүрүп жатат. Эгер азыр чыгып кетсеңиз, жүктөө жокко чыгарылат.</string>

@@ -140,7 +140,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = "app.revanced.manager.flutter"
+        // Repatch: own application id, so it installs next to the official ReVanced Manager.
+        applicationId = "app.repatch.manager"
 
         minSdk {
             version = release(26)
@@ -172,7 +173,11 @@ android {
 
         buildConfigField("String[]", "SUPPORTED_LOCALES", locales)
 
-        val deepLinkScheme = "revanced-manager"
+        // Repatch: the GitHub repository whose releases are used for self-updates.
+        val githubRepository = System.getenv("GITHUB_REPOSITORY") ?: "geraldvaguilar-art/repatch-manager"
+        buildConfigField("String", "GITHUB_REPOSITORY", "\"$githubRepository\"")
+
+        val deepLinkScheme = "repatch-manager"
         manifestPlaceholders["deepLinkScheme"] = deepLinkScheme
 
         buildConfigField("String", "DEEP_LINK_SCHEME", "\"$deepLinkScheme\"")

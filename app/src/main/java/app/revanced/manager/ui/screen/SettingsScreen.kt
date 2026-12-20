@@ -87,10 +87,8 @@ fun SettingsScreen(onBackClick: () -> Unit, navigate: (Settings.Destination) -> 
         suggestedVersionSafeguard
     ) {
         derivedStateOf {
-            disablePatchVersionCompatCheck ||
-                disableSelectionWarning ||
-                disableUniversalPatchCheck ||
-                !suggestedVersionSafeguard
+            // Repatch: version and selection safeguards are relaxed by default, so only flag the extra one.
+            disableUniversalPatchCheck
         }
     }
     val scrollState = rememberScrollState()

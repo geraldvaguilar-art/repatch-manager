@@ -18,23 +18,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">Karibu</string>
   <string name="onboarding_welcome_back">Hujambo! Hii ndiyo mpya</string>
   <string name="onboarding_apps_subtitle">Unaweza kuchagua programu ya kurekebisha sasa au ufanye baadaye</string>
-  <string name="onboarding_updates_subtitle">Sanidi masasisho ya kiotomatiki ili kuweka ReVanced Manager na marekebisho yakiwa ya kisasa</string>
-  <string name="onboarding_updates_note">ReVanced Manager itaunganisha kwenye %s ili kupakua matoleo ya awali ikiwa kifaa chako kimeunganishwa kwenye intaneti.</string>
+  <string name="onboarding_updates_subtitle">Sanidi masasisho ya kiotomatiki ili kuweka Repatch Manager na marekebisho yakiwa ya kisasa</string>
+  <string name="onboarding_updates_note">Repatch Manager itaunganisha kwenye %s ili kupakua matoleo ya awali ikiwa kifaa chako kimeunganishwa kwenye intaneti.</string>
   <string name="retry">Jaribu tena</string>
   <string name="onboarding_skip">Ruka kwa sasa</string>
   <string name="onboarding_recommended_version">Toleo linalopendekezwa: %s</string>
   <string name="onboarding_permissions_skip_title">Kuruka ruhusa?</string>
   <string name="onboarding_permissions_skip_description">Bila ruhusa zinazohitajika, baadhi ya vipengele huenda visifanye kazi vizuri. Unaweza kuzipa ruhusa hizo baadaye katika mipangilio ya programu.</string>
   <string name="onboarding_permissions_skip_anyway">Ruka hata hivyo</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager inahitaji ruhusa chache ili kufanya kazi vizuri</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager inahitaji ruhusa chache ili kufanya kazi vizuri</string>
   <string name="permission_install_apps">Sakinisha programu zisizojulikana</string>
   <string name="permission_install_apps_description">Inahitajika kusakinisha programu zilizorekebishwa</string>
   <string name="permission_notifications">Arifa</string>
   <string name="permission_battery">Uboreshaji wa betri</string>
   <string name="permission_battery_description">Inazuia urekebishaji kusiingiliwe chinichini</string>
   <string name="permission_grant">Ruhusu</string>
-  <string name="downloader_host_permission_label">Mwenyeji wa kipakua cha ReVanced Manager</string>
-  <string name="downloader_host_permission_description">Inatumika kudhibiti ufikiaji wa vipakua vya ReVanced Manager. Ni ReVanced Manager pekee ndiye anayemiliki hii.</string>
+  <string name="downloader_host_permission_label">Mwenyeji wa kipakua cha Repatch Manager</string>
+  <string name="downloader_host_permission_description">Inatumika kudhibiti ufikiaji wa vipakua vya Repatch Manager. Ni Repatch Manager pekee ndiye anayemiliki hii.</string>
   <string name="fab_patch_app">Rekebisha programu</string>
   <string name="fab_add_patches">Ongeza marekebisho</string>
   <string name="new_downloader_notification">Kipakuzi kipya kinapatikana. Bofya hapa ili kukisanidi.</string>
@@ -52,13 +52,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">Kiotomatiki · Kutumia vipakua vilivyopo</string>
   <string name="apk_source_auto_storage">Kiotomatiki · Chagua kutoka hifadhi</string>
   <string name="apk_source_downloaded">Imepakuliwa tayari</string>
-  <string name="auto_updates_dialog_description">Je, unataka ReVanced Manager iangalie masasisho mara kwa mara kwa vipengele vifuatavyo?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Je, unataka Repatch Manager iangalie masasisho mara kwa mara kwa vipengele vifuatavyo?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">Marekebisho ya ReVanced</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Vipakuzi</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Vipakuzi</string>
   <string name="auto_updates_dialog_note">Mipangilio hii inaweza kubadilishwa baadaye.
 
-    ReVanced Manager itaunganisha kwenye %s ili kupakua matoleo ya awali ikiwa kifaa chako kimeunganishwa kwenye intaneti.</string>
+    Repatch Manager itaunganisha kwenye %s ili kupakua matoleo ya awali ikiwa kifaa chako kimeunganishwa kwenye intaneti.</string>
   <string name="announcements_filter_tag">Chuja kwa lebo</string>
   <string name="announcements_show_archived">Onyesha yaliyohifadhiwa</string>
   <string name="updates_description">Angalia masasisho na uone orodha ya mabadiliko</string>
@@ -84,13 +84,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">Futa programu zilizochaguliwa</string>
   <string name="downloader_delete_apps_description">Una uhakika unataka kufuta programu zilizochaguliwa?</string>
   <string name="downloader_delete_single_description">Je, una uhakika unataka kufuta \"%s\"?</string>
-  <string name="downloader_settings_no_apps_description">Programu zilizopakuliwa kupitia ReVanced Manager zitaonekana hapa.</string>
+  <string name="downloader_settings_no_apps_description">Programu zilizopakuliwa kupitia Repatch Manager zitaonekana hapa.</string>
   <string name="downloader_url">URL ya kipakuaji</string>
   <string name="downloader_add">Ongeza Kipakuaji</string>
   <string name="select_downloader_type_dialog_description">Ongeza vipakuaji vipya kutoka URL au faili za ndani</string>
   <string name="local_downloaders_description">Ongeza vipakuaji kutoka hifadhi ya ndani.</string>
   <string name="remote_downloaders_description">Ongeza vipakuaji kutoka URL. Inaweza kusasishwa kiotomatiki.</string>
-  <string name="install_revanced_downloaders">Sakinisha vipakuzi ili kupata programu moja kwa moja ndani ya ReVanced Manager.</string>
+  <string name="install_revanced_downloaders">Sakinisha vipakuzi ili kupata programu moja kwa moja ndani ya Repatch Manager.</string>
   <string name="install_revanced_downloader">Sakinisha Vipakuzi vya ReVanced</string>
   <string name="cancel_downloader_install_title">Ghairi usakinishaji wa vipakuzi?</string>
   <string name="cancel_downloader_install_description">Usakinishaji wa vipakuzi unaendelea. Ukiondoka sasa, upakuaji utaghairiwa.</string>

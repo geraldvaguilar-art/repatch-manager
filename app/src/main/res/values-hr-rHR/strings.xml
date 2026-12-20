@@ -14,7 +14,7 @@ Second \"item\" text"</string>
 
 -->
 <resources>
-  <string name="app_name">ReVanced Manager</string>
+  <string name="app_name">Repatch Manager</string>
   <string name="patcher">Patcher</string>
   <string name="patches">Patchevi</string>
   <string name="cli">CLI</string>
@@ -22,23 +22,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">Dobrodošli u</string>
   <string name="onboarding_welcome_back">Bok! Ovo je novi</string>
   <string name="onboarding_apps_subtitle">Aplikaciju na koju želite primijeniti patch možete odabrati sada ili kasnije</string>
-  <string name="onboarding_updates_subtitle">Konfigurirajte automatska ažuriranja kako bi ReVanced Manager i patchevi ostali ažurni</string>
-  <string name="onboarding_updates_note">ReVanced Manager će se povezati s %s kako bi preuzeo početne verzije ako je vaš uređaj spojen na internet.</string>
+  <string name="onboarding_updates_subtitle">Konfigurirajte automatska ažuriranja kako bi Repatch Manager i patchevi ostali ažurni</string>
+  <string name="onboarding_updates_note">Repatch Manager će se povezati s %s kako bi preuzeo početne verzije ako je vaš uređaj spojen na internet.</string>
   <string name="retry">Pokušaj ponovno</string>
   <string name="onboarding_skip">Preskoči za sada</string>
   <string name="onboarding_recommended_version">Preporučena verzija: %s</string>
   <string name="onboarding_permissions_skip_title">Preskočiti dopuštenja?</string>
   <string name="onboarding_permissions_skip_description">Bez potrebnih dopuštenja, neke značajke možda neće ispravno raditi. Možete ih odobriti kasnije u postavkama aplikacije.</string>
   <string name="onboarding_permissions_skip_anyway">Svejedno preskoči</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager treba nekoliko dopuštenja za ispravan rad</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager treba nekoliko dopuštenja za ispravan rad</string>
   <string name="permission_install_apps">Instaliraj nepoznate aplikacije</string>
   <string name="permission_install_apps_description">Potrebno za instaliranje aplikacija s patchevima</string>
   <string name="permission_notifications">Obavijesti</string>
   <string name="permission_battery">Optimizacija baterije</string>
   <string name="permission_battery_description">Sprječava prekid primjenjivanja patcheva u pozadini</string>
   <string name="permission_grant">Dopusti</string>
-  <string name="downloader_host_permission_label">Poslužitelj za preuzimanje ReVanced Managera</string>
-  <string name="downloader_host_permission_description">Koristi se za kontrolu pristupa preuzimateljima ReVanced Managera. Samo ReVanced Manager ima ovo.</string>
+  <string name="downloader_host_permission_label">Poslužitelj za preuzimanje Repatch Managera</string>
+  <string name="downloader_host_permission_description">Koristi se za kontrolu pristupa preuzimateljima Repatch Managera. Samo Repatch Manager ima ovo.</string>
   <string name="toast_copied_to_clipboard">Kopirano!</string>
   <string name="copy_to_clipboard">Kopiraj u međuspremnik</string>
   <string name="dashboard">Upravljačka ploča</string>
@@ -75,13 +75,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">Automatski · Pomoću dostupnih preuzimatelja</string>
   <string name="apk_source_auto_storage">Automatski · Odabir iz pohrane</string>
   <string name="apk_source_downloaded">Već preuzeto</string>
-  <string name="auto_updates_dialog_description">Želite li da ReVanced Manager povremeno provjerava ažuriranja za sljedeće komponente?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Želite li da Repatch Manager povremeno provjerava ažuriranja za sljedeće komponente?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced patchevi</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Preuzimatelji</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Preuzimatelji</string>
   <string name="auto_updates_dialog_note">Ove postavke se mogu promijeniti kasnije.
 
-    ReVanced Manager će se povezati s %s kako bi preuzeo početne verzije ako je vaš uređaj spojen na internet.</string>
+    Repatch Manager će se povezati s %s kako bi preuzeo početne verzije ako je vaš uređaj spojen na internet.</string>
   <string name="announcements_filter_tag">Filtriraj po oznakama</string>
   <string name="announcements_show_archived">Prikaži arhivirano</string>
   <string name="general">Općenito</string>
@@ -110,13 +110,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">Izbriši odabrane aplikacije</string>
   <string name="downloader_delete_apps_description">Jeste li sigurni da želite izbrisati odabrane aplikacije?</string>
   <string name="downloader_delete_single_description">Jeste li sigurni da želite izbrisati \"%s\"?</string>
-  <string name="downloader_settings_no_apps_description">Aplikacije preuzete putem ReVanced Managera pojavit će se ovdje.</string>
+  <string name="downloader_settings_no_apps_description">Aplikacije preuzete putem Repatch Managera pojavit će se ovdje.</string>
   <string name="downloader_url">URL preuzimatelja</string>
   <string name="downloader_add">Dodaj preuzimatelja</string>
   <string name="select_downloader_type_dialog_description">Dodajte nove preuzimatelje s URL-a ili lokalnih datoteka</string>
   <string name="local_downloaders_description">Dodajte preuzimatelje iz lokalne pohrane.</string>
   <string name="remote_downloaders_description">Dodajte preuzimatelje s URL-a. Mogu se automatski ažurirati.</string>
-  <string name="install_revanced_downloaders">Instalirajte preuzimatelje kako biste aplikacije nabavili izravno unutar ReVanced Managera.</string>
+  <string name="install_revanced_downloaders">Instalirajte preuzimatelje kako biste aplikacije nabavili izravno unutar Repatch Managera.</string>
   <string name="install_revanced_downloader">Instaliraj ReVanced preuzimatelje</string>
   <string name="cancel_downloader_install_title">Otkazati instalaciju preuzimatelja?</string>
   <string name="cancel_downloader_install_description">Instalacija preuzimatelja je u tijeku. Ako sada izađete, preuzimanje će biti otkazano.</string>

@@ -18,23 +18,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">Selamat datang ke</string>
   <string name="onboarding_welcome_back">Hai! Ini yang baharu</string>
   <string name="onboarding_apps_subtitle">Anda boleh memilih aplikasi untuk ditampal sekarang atau lakukan kemudian</string>
-  <string name="onboarding_updates_subtitle">Konfigurasi kemas kini automatik untuk memastikan ReVanced Manager dan tampalan sentiasa terkini</string>
-  <string name="onboarding_updates_note">ReVanced Manager akan menyambung ke %s untuk memuat turun versi awal jika peranti anda disambungkan ke internet.</string>
+  <string name="onboarding_updates_subtitle">Konfigurasi kemas kini automatik untuk memastikan Repatch Manager dan tampalan sentiasa terkini</string>
+  <string name="onboarding_updates_note">Repatch Manager akan menyambung ke %s untuk memuat turun versi awal jika peranti anda disambungkan ke internet.</string>
   <string name="retry">Cuba lagi</string>
   <string name="onboarding_skip">Langkau buat masa ini</string>
   <string name="onboarding_recommended_version">Versi disyorkan: %s</string>
   <string name="onboarding_permissions_skip_title">Langkau kebenaran?</string>
   <string name="onboarding_permissions_skip_description">Tanpa kebenaran yang diperlukan, beberapa ciri mungkin tidak berfungsi dengan betul. Anda boleh memberikannya kemudian dalam tetapan aplikasi.</string>
   <string name="onboarding_permissions_skip_anyway">Langkau juga</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager memerlukan beberapa kebenaran untuk berfungsi dengan baik</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager memerlukan beberapa kebenaran untuk berfungsi dengan baik</string>
   <string name="permission_install_apps">Pasang aplikasi tidak diketahui</string>
   <string name="permission_install_apps_description">Diperlukan untuk memasang aplikasi yang ditampal</string>
   <string name="permission_notifications">Pemberitahuan</string>
   <string name="permission_battery">Pengoptimuman bateri</string>
   <string name="permission_battery_description">Mencegah penampalan daripada terganggu di latar belakang</string>
   <string name="permission_grant">Beri</string>
-  <string name="downloader_host_permission_label">Hos pemuat turun ReVanced Manager</string>
-  <string name="downloader_host_permission_description">Digunakan untuk mengawal akses kepada pemuat turun ReVanced Manager. Hanya ReVanced Manager yang memilikinya.</string>
+  <string name="downloader_host_permission_label">Hos pemuat turun Repatch Manager</string>
+  <string name="downloader_host_permission_description">Digunakan untuk mengawal akses kepada pemuat turun Repatch Manager. Hanya Repatch Manager yang memilikinya.</string>
   <string name="fab_patch_app">Tampal aplikasi</string>
   <string name="fab_add_patches">Tambah tampalan</string>
   <string name="new_downloader_notification">Pemuat turun baharu tersedia. Klik di sini untuk mengkonfigurasinya.</string>
@@ -52,13 +52,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">Automatik · Menggunakan pengunduh yang tersedia</string>
   <string name="apk_source_auto_storage">Automatik · Pilih dari storan</string>
   <string name="apk_source_downloaded">Sudah dimuat turun</string>
-  <string name="auto_updates_dialog_description">Adakah anda mahu ReVanced Manager menyemak kemas kini secara berkala untuk komponen berikut?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Adakah anda mahu Repatch Manager menyemak kemas kini secara berkala untuk komponen berikut?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">Tampalan ReVanced</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Pemuat turun</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Pemuat turun</string>
   <string name="auto_updates_dialog_note">Tetapan ini boleh diubah kemudian.
 
-    ReVanced Manager akan menyambung ke %s untuk memuat turun versi awal jika peranti anda disambungkan ke internet.</string>
+    Repatch Manager akan menyambung ke %s untuk memuat turun versi awal jika peranti anda disambungkan ke internet.</string>
   <string name="announcements_filter_tag">Tapis mengikut tag</string>
   <string name="announcements_show_archived">Tunjukkan yang diarkibkan</string>
   <string name="updates_description">Semak kemas kini dan lihat log perubahan</string>
@@ -84,13 +84,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">Padam aplikasi yang dipilih</string>
   <string name="downloader_delete_apps_description">Adakah anda pasti mahu memadam aplikasi yang dipilih?</string>
   <string name="downloader_delete_single_description">Adakah anda pasti ingin memadam \"%s\"?</string>
-  <string name="downloader_settings_no_apps_description">Aplikasi yang dimuat turun melalui ReVanced Manager akan muncul di sini.</string>
+  <string name="downloader_settings_no_apps_description">Aplikasi yang dimuat turun melalui Repatch Manager akan muncul di sini.</string>
   <string name="downloader_url">URL Pemuat Turun</string>
   <string name="downloader_add">Tambah Pemuat Turun</string>
   <string name="select_downloader_type_dialog_description">Tambah pemuat turun baharu daripada URL atau fail setempat</string>
   <string name="local_downloaders_description">Tambah pemuat turun daripada storan setempat.</string>
   <string name="remote_downloaders_description">Tambah pemuat turun daripada URL. Boleh dikemas kini secara automatik.</string>
-  <string name="install_revanced_downloaders">Pasang pemuat turun untuk mendapatkan aplikasi terus dalam ReVanced Manager.</string>
+  <string name="install_revanced_downloaders">Pasang pemuat turun untuk mendapatkan aplikasi terus dalam Repatch Manager.</string>
   <string name="install_revanced_downloader">Pasang Pemuat Turun ReVanced</string>
   <string name="cancel_downloader_install_title">Batalkan pemasangan pemuat turun?</string>
   <string name="cancel_downloader_install_description">Pemasangan pemuat turun sedang berjalan. Jika anda keluar sekarang, muat turun akan dibatalkan.</string>

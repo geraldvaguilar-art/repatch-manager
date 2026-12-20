@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "revanced-manager"
+rootProject.name = "repatch-manager"
 include(":app", ":api")

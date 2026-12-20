@@ -1,7 +1,9 @@
 package app.revanced.manager.domain.sources
 
 import app.revanced.manager.data.redux.ActionContext
+import app.revanced.manager.domain.manager.PreferencesManager
 import app.revanced.manager.network.api.ReVancedAPI
+import app.revanced.manager.network.github.GitHubReleases
 import app.revanced.manager.network.dto.ReVancedAsset
 import app.revanced.manager.network.service.HttpService
 import app.revanced.manager.network.utils.APIResponse
@@ -83,7 +85,16 @@ class JsonSource<T>(
     autoUpdate: Boolean,
     loader: Loader<T>
 ) : RemoteSource<T>(name, uid, versionHash, releasedAt, error, file, endpoint, autoUpdate, loader) {
+    private val prefs: PreferencesManager by inject()
+
     override suspend fun getLatestInfo() = withContext(Dispatchers.IO) {
+        // Repatch: a plain GitHub repository link reads its latest release directly.
+        if (GitHubReleases.isGitHubRepoUrl(endpoint)) {
+            return@withContext with(GitHubReleases) {
+                http.latestAsset(endpoint, prefs.usePatchesPrereleases.get())
+            }
+        }
+
         http.request<ReVancedAsset> {
             url(endpoint)
         }.getOrThrow()

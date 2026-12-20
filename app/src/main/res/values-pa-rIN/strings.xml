@@ -19,16 +19,16 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_back">ਹੈਲੋ! ਇਹ ਨਵਾਂ ਹੈ</string>
   <string name="onboarding_apps_subtitle">ਤੁਸੀਂ ਹੁਣ ਪੈਚ ਕਰਨ ਲਈ ਇੱਕ ਐਪ ਚੁਣ ਸਕਦੇ ਹੋ ਜਾਂ ਬਾਅਦ ਵਿੱਚ ਕਰ ਸਕਦੇ ਹੋ</string>
   <string name="onboarding_apps_network_error">ਪੈਚ ਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ ਕਿਉਂਕਿ ਨੈੱਟਵਰਕ ਉਪਲਬਧ ਨਹੀਂ ਹੈ ਜਾਂ ਅਸਥਿਰ ਹੈ। ਇੱਕ ਸਥਿਰ ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
-  <string name="onboarding_updates_subtitle">ReVanced Manager ਅਤੇ ਪੈਚਾਂ ਨੂੰ ਅੱਪ-ਟੂ-ਡੇਟ ਰੱਖਣ ਲਈ ਆਟੋਮੈਟਿਕ ਅੱਪਡੇਟਾਂ ਨੂੰ ਕੌਂਫਿਗਰ ਕਰੋ</string>
+  <string name="onboarding_updates_subtitle">Repatch Manager ਅਤੇ ਪੈਚਾਂ ਨੂੰ ਅੱਪ-ਟੂ-ਡੇਟ ਰੱਖਣ ਲਈ ਆਟੋਮੈਟਿਕ ਅੱਪਡੇਟਾਂ ਨੂੰ ਕੌਂਫਿਗਰ ਕਰੋ</string>
   <string name="banner_sources_not_downloaded_description">ਸੈੱਟਅੱਪ ਦੌਰਾਨ ਪੈਚ ਅਤੇ ਡਾਊਨਲੋਡਰ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ। ਉਹਨਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਅੱਪਡੇਟ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
-  <string name="onboarding_updates_note">ReVanced Manager ਤੁਹਾਡੇ ਜੰਤਰ ਦੇ ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸ਼ੁਰੂਆਤੀ ਸੰਸਕਰਣਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ %s ਨਾਲ ਕਨੈਕਟ ਕਰੇਗਾ।</string>
+  <string name="onboarding_updates_note">Repatch Manager ਤੁਹਾਡੇ ਜੰਤਰ ਦੇ ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸ਼ੁਰੂਆਤੀ ਸੰਸਕਰਣਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ %s ਨਾਲ ਕਨੈਕਟ ਕਰੇਗਾ।</string>
   <string name="retry">ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
   <string name="onboarding_skip">ਹੁਣੇ ਛੱਡੋ</string>
   <string name="onboarding_recommended_version">ਸਿਫ਼ਾਰਸ਼ੀ ਸੰਸਕਰਣ: %s</string>
   <string name="onboarding_permissions_skip_title">ਇਜਾਜ਼ਤਾਂ ਛੱਡੋ?</string>
   <string name="onboarding_permissions_skip_description">ਲੋੜੀਂਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਤੋਂ ਬਿਨਾਂ, ਕੁਝ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦੀਆਂ। ਤੁਸੀਂ ਉਹਨਾਂ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਐਪ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਦੇ ਸਕਦੇ ਹੋ।</string>
   <string name="onboarding_permissions_skip_anyway">ਫਿਰ ਵੀ ਛੱਡੋ</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਨ ਲਈ ਕੁਝ ਇਜਾਜ਼ਤਾਂ ਦੀ ਲੋੜ ਹੈ</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਨ ਲਈ ਕੁਝ ਇਜਾਜ਼ਤਾਂ ਦੀ ਲੋੜ ਹੈ</string>
   <string name="permission_install_apps">ਅਣਜਾਣ ਐਪਸ ਸਥਾਪਤ ਕਰੋ</string>
   <string name="permission_install_apps_description">ਪੈਚ ਕੀਤੀਆਂ ਐਪਲੀਕੇਸ਼ਨਾਂ ਨੂੰ ਸਥਾਪਤ ਕਰਨ ਲਈ ਲੋੜੀਂਦਾ ਹੈ</string>
   <string name="permission_notifications">ਸੂਚਨਾਵਾਂ</string>
@@ -36,8 +36,8 @@ Second \"item\" text"</string>
   <string name="permission_battery">ਬੈਟਰੀ ਅਨੁਕੂਲਨ</string>
   <string name="permission_battery_description">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਪੈਚਿੰਗ ਨੂੰ ਰੁਕਣ ਤੋਂ ਰੋਕਦਾ ਹੈ</string>
   <string name="permission_grant">ਦੇਵੋ</string>
-  <string name="downloader_host_permission_label">ReVanced Manager ਡਾਊਨਲੋਡਰ ਹੋਸਟ</string>
-  <string name="downloader_host_permission_description">ReVanced Manager ਡਾਊਨਲੋਡਰਾਂ ਤੱਕ ਪਹੁੰਚ ਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ ReVanced Manager ਕੋਲ ਇਹ ਹੈ।</string>
+  <string name="downloader_host_permission_label">Repatch Manager ਡਾਊਨਲੋਡਰ ਹੋਸਟ</string>
+  <string name="downloader_host_permission_description">Repatch Manager ਡਾਊਨਲੋਡਰਾਂ ਤੱਕ ਪਹੁੰਚ ਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ Repatch Manager ਕੋਲ ਇਹ ਹੈ।</string>
   <string name="fab_patch_app">ਇੱਕ ਐਪ ਪੈਚ ਕਰੋ</string>
   <string name="fab_add_patches">ਪੈਚ ਸ਼ਾਮਲ ਕਰੋ</string>
   <string name="new_downloader_notification">ਨਵੇਂ ਡਾਊਨਲੋਡਰ ਉਪਲਬਧ ਹਨ। ਉਹਨਾਂ ਨੂੰ ਕੌਂਫਿਗਰ ਕਰਨ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ।</string>
@@ -55,13 +55,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">ਆਟੋ · ਉਪਲਬਧ ਡਾਊਨਲੋਡਰਾਂ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ</string>
   <string name="apk_source_auto_storage">ਆਟੋ · ਸਟੋਰੇਜ ਤੋਂ ਚੁਣੋ</string>
   <string name="apk_source_downloaded">ਪਹਿਲਾਂ ਹੀ ਡਾਊਨਲੋਡ ਕੀਤਾ ਗਿਆ</string>
-  <string name="auto_updates_dialog_description">ਕੀ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ReVanced Manager ਨਿਯਮਿਤ ਤੌਰ \'ਤੇ ਹੇਠਾਂ ਦਿੱਤੇ ਭਾਗਾਂ ਲਈ ਅੱਪਡੇਟ ਦੀ ਜਾਂਚ ਕਰੇ?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">ਕੀ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ Repatch Manager ਨਿਯਮਿਤ ਤੌਰ \'ਤੇ ਹੇਠਾਂ ਦਿੱਤੇ ਭਾਗਾਂ ਲਈ ਅੱਪਡੇਟ ਦੀ ਜਾਂਚ ਕਰੇ?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced ਪੈਚ</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: ਡਾਊਨਲੋਡਰ</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: ਡਾਊਨਲੋਡਰ</string>
   <string name="auto_updates_dialog_note">ਇਹ ਸੈਟਿੰਗਾਂ ਬਾਅਦ ਵਿੱਚ ਬਦਲੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।
 
-    ReVanced Manager ਤੁਹਾਡੇ ਜੰਤਰ ਦੇ ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸ਼ੁਰੂਆਤੀ ਸੰਸਕਰਣਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ %s ਨਾਲ ਕਨੈਕਟ ਕਰੇਗਾ।</string>
+    Repatch Manager ਤੁਹਾਡੇ ਜੰਤਰ ਦੇ ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਸ਼ੁਰੂਆਤੀ ਸੰਸਕਰਣਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ %s ਨਾਲ ਕਨੈਕਟ ਕਰੇਗਾ।</string>
   <string name="announcements_filter_tag">ਟੈਗ ਅਨੁਸਾਰ ਫਿਲਟਰ ਕਰੋ</string>
   <string name="announcements_show_archived">ਪੁਰਾਲੇਖਬੱਧ ਦਿਖਾਓ</string>
   <string name="updates_description">ਅੱਪਡੇਟ ਲਈ ਜਾਂਚ ਕਰੋ ਅਤੇ ਬਦਲਾਵ ਦਾ ਲੌਗ ਵੇਖੋ</string>
@@ -87,13 +87,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">ਚੁਣੀਆਂ ਹੋਈਆਂ ਐਪਾਂ ਨੂੰ ਮਿਟਾਓ</string>
   <string name="downloader_delete_apps_description">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਹੋ ਕਿ ਤੁਸੀਂ ਚੁਣੀਆਂ ਹੋਈਆਂ ਐਪਾਂ ਨੂੰ ਮਿਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
   <string name="downloader_delete_single_description">ਕੀ ਤੁਸੀਂ ਨਿਸ਼ਚਤ ਹੋ ਕਿ ਤੁਸੀਂ \"%s\" ਨੂੰ ਮਿਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
-  <string name="downloader_settings_no_apps_description">ReVanced Manager ਰਾਹੀਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਐਪਸ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੀਆਂ।</string>
+  <string name="downloader_settings_no_apps_description">Repatch Manager ਰਾਹੀਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਐਪਸ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੀਆਂ।</string>
   <string name="downloader_url">ਡਾਊਨਲੋਡਰ URL</string>
   <string name="downloader_add">ਡਾਊਨਲੋਡਰ ਸ਼ਾਮਲ ਕਰੋ</string>
   <string name="select_downloader_type_dialog_description">URL ਜਾਂ ਸਥਾਨਕ ਫਾਈਲਾਂ ਤੋਂ ਨਵੇਂ ਡਾਊਨਲੋਡਰ ਸ਼ਾਮਲ ਕਰੋ</string>
   <string name="local_downloaders_description">ਸਥਾਨਕ ਸਟੋਰੇਜ ਤੋਂ ਡਾਊਨਲੋਡਰ ਸ਼ਾਮਲ ਕਰੋ।</string>
   <string name="remote_downloaders_description">URL ਤੋਂ ਡਾਊਨਲੋਡਰ ਸ਼ਾਮਲ ਕਰੋ। ਆਟੋਮੈਟਿਕਲੀ ਅੱਪਡੇਟ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ।</string>
-  <string name="install_revanced_downloaders">ReVanced Manager ਦੇ ਅੰਦਰ ਸਿੱਧੇ ਐਪਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਡਾਊਨਲੋਡਰ ਸਥਾਪਤ ਕਰੋ।</string>
+  <string name="install_revanced_downloaders">Repatch Manager ਦੇ ਅੰਦਰ ਸਿੱਧੇ ਐਪਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਡਾਊਨਲੋਡਰ ਸਥਾਪਤ ਕਰੋ।</string>
   <string name="install_revanced_downloader">ReVanced ਡਾਊਨਲੋਡਰ ਸਥਾਪਤ ਕਰੋ</string>
   <string name="cancel_downloader_install_title">ਡਾਊਨਲੋਡਰ ਸਥਾਪਨਾ ਰੱਦ ਕਰੀਏ?</string>
   <string name="cancel_downloader_install_description">ਇੱਕ ਡਾਊਨਲੋਡਰਾਂ ਦੀ ਸਥਾਪਨਾ ਚੱਲ ਰਹੀ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਹੁਣ ਛੱਡਦੇ ਹੋ, ਤਾਂ ਡਾਊਨਲੋਡ ਰੱਦ ਹੋ ਜਾਵੇਗਾ।</string>

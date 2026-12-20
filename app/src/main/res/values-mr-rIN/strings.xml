@@ -18,23 +18,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">स्वागत आहे</string>
   <string name="onboarding_welcome_back">नमस्ते! हे नवीन आहे</string>
   <string name="onboarding_apps_subtitle">तुम्ही आता पॅच करण्यासाठी एखादे ॲप निवडू शकता किंवा नंतर करू शकता</string>
-  <string name="onboarding_updates_subtitle">ReVanced Manager आणि पॅचेस अद्ययावित ठेवण्यासाठी स्वयंचलित अद्यतने कॉन्फिगर करा</string>
-  <string name="onboarding_updates_note">तुमचे डिव्हाइस इंटरनेटशी कनेक्ट केलेले असल्यास, सुरुवातीच्या आवृत्त्या डाउनलोड करण्यासाठी ReVanced Manager %s शी कनेक्ट होईल.</string>
+  <string name="onboarding_updates_subtitle">Repatch Manager आणि पॅचेस अद्ययावित ठेवण्यासाठी स्वयंचलित अद्यतने कॉन्फिगर करा</string>
+  <string name="onboarding_updates_note">तुमचे डिव्हाइस इंटरनेटशी कनेक्ट केलेले असल्यास, सुरुवातीच्या आवृत्त्या डाउनलोड करण्यासाठी Repatch Manager %s शी कनेक्ट होईल.</string>
   <string name="retry">पुन्हा प्रयत्न करा</string>
   <string name="onboarding_skip">आत्तापुरते वगळा</string>
   <string name="onboarding_recommended_version">शिफारस केलेली आवृत्ती: %s</string>
   <string name="onboarding_permissions_skip_title">परवानग्या वगळायच्या?</string>
   <string name="onboarding_permissions_skip_description">आवश्यक परवानग्यांशिवाय, काही वैशिष्ट्ये योग्यरित्या कार्य करू शकत नाहीत. तुम्ही त्या नंतर ॲप सेटिंग्जमध्ये देऊ शकता.</string>
   <string name="onboarding_permissions_skip_anyway">तरीही वगळा</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager ला योग्यरित्या कार्य करण्यासाठी काही परवानग्या आवश्यक आहेत</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager ला योग्यरित्या कार्य करण्यासाठी काही परवानग्या आवश्यक आहेत</string>
   <string name="permission_install_apps">अज्ञात ॲप्स स्थापित करा</string>
   <string name="permission_install_apps_description">पॅच केलेले ॲप्लिकेशन स्थापित करण्यासाठी आवश्यक</string>
   <string name="permission_notifications">सूचना</string>
   <string name="permission_battery">बॅटरी ऑप्टिमायझेशन</string>
   <string name="permission_battery_description">पार्श्वभूमीमध्ये पॅचिंगला व्यत्यय येण्यापासून प्रतिबंधित करते</string>
   <string name="permission_grant">अनुमती द्या</string>
-  <string name="downloader_host_permission_label">ReVanced Manager डाउनलोडर होस्ट</string>
-  <string name="downloader_host_permission_description">ReVanced Manager डाउनलोडरमध्ये प्रवेश नियंत्रित करण्यासाठी वापरले जाते. फक्त ReVanced Manager कडे हे आहे.</string>
+  <string name="downloader_host_permission_label">Repatch Manager डाउनलोडर होस्ट</string>
+  <string name="downloader_host_permission_description">Repatch Manager डाउनलोडरमध्ये प्रवेश नियंत्रित करण्यासाठी वापरले जाते. फक्त Repatch Manager कडे हे आहे.</string>
   <string name="fab_patch_app">ॲप पॅच करा</string>
   <string name="fab_add_patches">पॅच जोडा</string>
   <string name="new_downloader_notification">नवीन डाउनलोडर उपलब्ध आहे/आहेत. ते कॉन्फिगर करण्यासाठी येथे क्लिक करा.</string>
@@ -52,13 +52,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">स्वयंचलित · उपलब्ध डाउनलोडर वापरून</string>
   <string name="apk_source_auto_storage">स्वयंचलित · स्टोरेजमधून निवडा</string>
   <string name="apk_source_downloaded">आधीच डाउनलोड केले आहे</string>
-  <string name="auto_updates_dialog_description">तुम्हाला ReVanced Manager ने खालील घटकांसाठी नियमितपणे अद्यतने तपासावी असे वाटते का?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">तुम्हाला Repatch Manager ने खालील घटकांसाठी नियमितपणे अद्यतने तपासावी असे वाटते का?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced पॅच</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: डाउनलोडर</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: डाउनलोडर</string>
   <string name="auto_updates_dialog_note">या सेटिंग्ज नंतर बदलल्या जाऊ शकतात.
 
-    तुमचे डिव्हाइस इंटरनेटशी कनेक्ट केलेले असल्यास, सुरुवातीच्या आवृत्त्या डाउनलोड करण्यासाठी ReVanced Manager %s शी कनेक्ट होईल.</string>
+    तुमचे डिव्हाइस इंटरनेटशी कनेक्ट केलेले असल्यास, सुरुवातीच्या आवृत्त्या डाउनलोड करण्यासाठी Repatch Manager %s शी कनेक्ट होईल.</string>
   <string name="announcements_filter_tag">टॅगनुसार फिल्टर करा</string>
   <string name="announcements_show_archived">संग्रहित दाखवा</string>
   <string name="updates_description">अद्यतने तपासा आणि बदल लॉग पहा</string>
@@ -84,13 +84,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">निवडलेले ॲप्स हटवा</string>
   <string name="downloader_delete_apps_description">तुम्ही निवडलेले ॲप्स हटवू इच्छिता याची तुम्हाला खात्री आहे का?</string>
   <string name="downloader_delete_single_description">तुम्हाला \"%s\" हटवायचे आहे याची खात्री आहे का?</string>
-  <string name="downloader_settings_no_apps_description">ReVanced Manager द्वारे डाउनलोड केलेले ॲप्स येथे दिसतील.</string>
+  <string name="downloader_settings_no_apps_description">Repatch Manager द्वारे डाउनलोड केलेले ॲप्स येथे दिसतील.</string>
   <string name="downloader_url">डाउनलोडर URL</string>
   <string name="downloader_add">डाउनलोडर जोडा</string>
   <string name="select_downloader_type_dialog_description">URL किंवा स्थानिक फाईल्समधून नवीन डाउनलोडर जोडा</string>
   <string name="local_downloaders_description">स्थानिक स्टोरेजमधून डाउनलोडर जोडा.</string>
   <string name="remote_downloaders_description">URL मधून डाउनलोडर जोडा. ते आपोआप अपडेट केले जाऊ शकतात.</string>
-  <string name="install_revanced_downloaders">ReVanced Manager मध्ये थेट ॲप्स मिळवण्यासाठी डाउनलोडर स्थापित करा.</string>
+  <string name="install_revanced_downloaders">Repatch Manager मध्ये थेट ॲप्स मिळवण्यासाठी डाउनलोडर स्थापित करा.</string>
   <string name="install_revanced_downloader">ReVanced डाउनलोडर स्थापित करा</string>
   <string name="cancel_downloader_install_title">डाउनलोडरची स्थापना रद्द करायची?</string>
   <string name="cancel_downloader_install_description">डाउनलोडरची स्थापना प्रगतीपथावर आहे. तुम्ही आता सोडल्यास, डाउनलोड रद्द होईल.</string>

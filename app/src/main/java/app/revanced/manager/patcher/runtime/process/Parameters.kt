@@ -16,6 +16,7 @@ data class Parameters(
     val outputFile: String,
     val configurations: List<PatchConfiguration>,
     val minLogLevel: LogLevel,
+    val autoSkipFailedPatches: Boolean,
 ) : Parcelable
 
 @Parcelize

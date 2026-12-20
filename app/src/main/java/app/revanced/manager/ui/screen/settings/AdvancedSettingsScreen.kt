@@ -1,5 +1,6 @@
 package app.revanced.manager.ui.screen.settings
 
+import android.Manifest
 import android.app.ActivityManager
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -52,6 +53,7 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.launch
 import app.revanced.manager.BuildConfig
 import app.revanced.manager.R
+import app.revanced.manager.domain.worker.PatchUpdateCheckWorker
 import app.revanced.manager.patcher.logger.LogLevel
 import app.revanced.manager.ui.component.ColumnWithScrollbar
 import app.revanced.manager.ui.component.ListSection
@@ -188,6 +190,30 @@ fun AdvancedSettingsScreen(
             ) {
                 val useProcessRuntime by viewModel.prefs.useProcessRuntime.getAsState()
 
+                BooleanItem(
+                    preference = viewModel.prefs.autoSkipFailedPatches,
+                    coroutineScope = viewModel.viewModelScope,
+                    headline = R.string.auto_skip_failed_patches,
+                    description = R.string.auto_skip_failed_patches_description,
+                )
+                val patchUpdateNotifications by viewModel.prefs.patchUpdateNotifications.getAsState()
+                val notificationPermissionLauncher = rememberLauncherForActivityResult(
+                    ActivityResultContracts.RequestPermission()
+                ) { }
+                BooleanItem(
+                    value = patchUpdateNotifications,
+                    onValueChange = { enabled ->
+                        viewModel.viewModelScope.launch {
+                            viewModel.prefs.patchUpdateNotifications.update(enabled)
+                        }
+                        PatchUpdateCheckWorker.schedule(context, enabled)
+                        if (enabled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        }
+                    },
+                    headline = R.string.patch_update_notifications,
+                    description = R.string.patch_update_notifications_description,
+                )
                 BooleanItem(
                     preference = viewModel.prefs.useProcessRuntime,
                     coroutineScope = viewModel.viewModelScope,

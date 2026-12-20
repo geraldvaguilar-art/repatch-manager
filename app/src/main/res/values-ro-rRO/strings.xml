@@ -14,7 +14,7 @@ Second \"item\" text"</string>
 
 -->
 <resources>
-  <string name="app_name">ReVanced Manager</string>
+  <string name="app_name">Repatch Manager</string>
   <string name="patcher">Patcher</string>
   <string name="patches">Patch-uri</string>
   <string name="cli">CLI</string>
@@ -23,16 +23,16 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_back">Salut! Este noul</string>
   <string name="onboarding_apps_subtitle">Puteți selecta o aplicație pentru a o patch-ui acum sau mai târziu</string>
   <string name="onboarding_apps_network_error">Nu s-au putut încărca patch-urile deoarece rețeaua este indisponibilă sau instabilă. Conectați-vă la o rețea stabilă și încercați din nou.</string>
-  <string name="onboarding_updates_subtitle">Configurați actualizări automate pentru a menține ReVanced Manager și patch-urile la zi</string>
+  <string name="onboarding_updates_subtitle">Configurați actualizări automate pentru a menține Repatch Manager și patch-urile la zi</string>
   <string name="banner_sources_not_downloaded_description">Patch-urile și descărcătoarele nu au putut fi descărcate în timpul configurării. Atingeți actualizare pentru a le descărca.</string>
-  <string name="onboarding_updates_note">ReVanced Manager se va conecta la %s pentru a descărca versiunile inițiale dacă dispozitivul tău este conectat la internet.</string>
+  <string name="onboarding_updates_note">Repatch Manager se va conecta la %s pentru a descărca versiunile inițiale dacă dispozitivul tău este conectat la internet.</string>
   <string name="retry">Reîncercați</string>
   <string name="onboarding_skip">Omiteți pentru moment</string>
   <string name="onboarding_recommended_version">Versiune recomandată: %s</string>
   <string name="onboarding_permissions_skip_title">Omiteți permisiunile?</string>
   <string name="onboarding_permissions_skip_description">Fără permisiunile necesare, unele funcții ar putea să nu funcționeze corect. Le puteți acorda mai târziu din setările aplicației.</string>
   <string name="onboarding_permissions_skip_anyway">Omiteți oricum</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager are nevoie de câteva permisiuni pentru a funcționa corect</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager are nevoie de câteva permisiuni pentru a funcționa corect</string>
   <string name="permission_install_apps">Instalați aplicații necunoscute</string>
   <string name="permission_install_apps_description">Necesar pentru a instala aplicațiile patch-uite</string>
   <string name="permission_notifications">Notificări</string>
@@ -40,8 +40,8 @@ Second \"item\" text"</string>
   <string name="permission_battery">Optimizare baterie</string>
   <string name="permission_battery_description">Previne întreruperea patch-uirii în fundal</string>
   <string name="permission_grant">Acordă</string>
-  <string name="downloader_host_permission_label">Gazdă de descărcare ReVanced Manager</string>
-  <string name="downloader_host_permission_description">Folosit pentru a controla accesul la descărcătoarele ReVanced Manager. Numai ReVanced Manager are acest lucru.</string>
+  <string name="downloader_host_permission_label">Gazdă de descărcare Repatch Manager</string>
+  <string name="downloader_host_permission_description">Folosit pentru a controla accesul la descărcătoarele Repatch Manager. Numai Repatch Manager are acest lucru.</string>
   <string name="toast_copied_to_clipboard">Copiat!</string>
   <string name="copy_to_clipboard">Copiază în clipboard</string>
   <string name="dashboard">Tablou de bord</string>
@@ -92,13 +92,13 @@ Second \"item\" text"</string>
   <string name="apk_source_downloaded">Deja descărcat</string>
   <string name="legacy_import_failed">Nu s-au putut importa setările vechi</string>
   <string name="auto_updates_dialog_title">Configurează actualizările</string>
-  <string name="auto_updates_dialog_description">Doriți ca ReVanced Manager să verifice periodic actualizările pentru următoarele componente?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Doriți ca Repatch Manager să verifice periodic actualizările pentru următoarele componente?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">Patch-uri ReVanced</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Descărcătoare</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Descărcătoare</string>
   <string name="auto_updates_dialog_note">Aceste setări pot fi modificate mai târziu.
 
-    ReVanced Manager se va conecta la %s pentru a descărca versiunile inițiale dacă dispozitivul tău este conectat la internet.</string>
+    Repatch Manager se va conecta la %s pentru a descărca versiunile inițiale dacă dispozitivul tău este conectat la internet.</string>
   <string name="announcements_filter_tag">Filtrează după etichetă</string>
   <string name="announcements_show_archived">Afișează arhivate</string>
   <string name="general">General</string>
@@ -206,13 +206,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_description">Sigur doriți să ștergeți aplicațiile selectate?</string>
   <string name="downloader_delete_single_description">Sigur doriți să ștergeți \"%s\"?</string>
   <string name="downloader_settings_no_apps">Nu s-au găsit aplicații descărcate.</string>
-  <string name="downloader_settings_no_apps_description">Aplicațiile descărcate prin ReVanced Manager vor apărea aici.</string>
+  <string name="downloader_settings_no_apps_description">Aplicațiile descărcate prin Repatch Manager vor apărea aici.</string>
   <string name="downloader_url">URL descărcător</string>
   <string name="downloader_add">Adaugă descărcător</string>
   <string name="select_downloader_type_dialog_description">Adăugați descărcători noi din URL sau fișiere locale</string>
   <string name="local_downloaders_description">Adăugați descărcători din stocarea locală.</string>
   <string name="remote_downloaders_description">Adăugați descărcători din URL. Pot fi actualizați automat.</string>
-  <string name="install_revanced_downloaders">Instalați descărcătoare pentru a obține aplicații direct în ReVanced Manager.</string>
+  <string name="install_revanced_downloaders">Instalați descărcătoare pentru a obține aplicații direct în Repatch Manager.</string>
   <string name="install_revanced_downloader">Instalați descărcătoare ReVanced</string>
   <string name="cancel_downloader_install_title">Anulați instalarea descărcătoarelor?</string>
   <string name="cancel_downloader_install_description">O instalare de descărcătoare este în curs. Dacă părăsiți acum, descărcarea va fi anulată.</string>
@@ -265,8 +265,8 @@ Second \"item\" text"</string>
   <string name="api_url">URL API</string>
   <string name="api_url_description">API-ul utilizat pentru a descărca fișierele necesare</string>
   <string name="api_url_dialog_title">Schimbați URL-ul API</string>
-  <string name="api_url_dialog_description">Schimbați URL-ul API al ReVanced Manager. ReVanced Manager utilizează API-ul pentru a descărca patch-uri și actualizări.</string>
-  <string name="api_url_dialog_warning">ReVanced Manager se conectează la API pentru a descărca patch-uri și actualizări. Asigurați-vă că aveți încredere în acesta.</string>
+  <string name="api_url_dialog_description">Schimbați URL-ul API al Repatch Manager. Repatch Manager utilizează API-ul pentru a descărca patch-uri și actualizări.</string>
+  <string name="api_url_dialog_warning">Repatch Manager se conectează la API pentru a descărca patch-uri și actualizări. Asigurați-vă că aveți încredere în acesta.</string>
   <string name="api_url_dialog_save">Setare</string>
   <string name="api_url_dialog_reset">Resetare URL API</string>
   <string name="device">Dispozitiv</string>
@@ -436,8 +436,8 @@ Second \"item\" text"</string>
   <string name="patches_delete_multiple_dialog_description">Sigur doriți să ștergeți corecțiile selectate?</string>
   <string name="announcements">Anunțuri</string>
   <string name="archive">Arhivă</string>
-  <string name="about_revanced_manager">Despre ReVanced Manager</string>
-  <string name="revanced_manager_description">ReVanced Manager este o aplicație Android care utilizează ReVanced Patcher pentru a corecta aplicațiile Android. Vă permite să descărcați și să corectați aplicații cu corecții personalizate și să gestionați procesul de aplicare a corecțiilor.</string>
+  <string name="about_revanced_manager">Despre Repatch Manager</string>
+  <string name="revanced_manager_description">Repatch Manager este o aplicație Android care utilizează ReVanced Patcher pentru a corecta aplicațiile Android. Vă permite să descărcați și să corectați aplicații cu corecții personalizate și să gestionați procesul de aplicare a corecțiilor.</string>
   <string name="developer_options_taps">%d apăsări rămase</string>
   <string name="developer_options_enabled">Opțiuni dezvoltator activate</string>
   <string name="developer_options_already_enabled">Opțiunile dezvoltator sunt deja activate</string>
@@ -451,17 +451,17 @@ Second \"item\" text"</string>
   <string name="view_update">Vizualizați actualizarea</string>
   <string name="manual_update_check_description">Verificați manual actualizările</string>
   <string name="update_checking_manager">Verificați actualizările la pornire</string>
-  <string name="update_checking_manager_description">Verificați versiunile noi ale ReVanced Manager la pornirea aplicației</string>
+  <string name="update_checking_manager_description">Verificați versiunile noi ale Repatch Manager la pornirea aplicației</string>
   <string name="update_checking_downloader">Verificați actualizările descărcătoarelor ReVanced la pornire</string>
   <string name="update_checking_downloader_description">Verificați actualizările pentru descărcătoarele ReVanced instalate la pornirea aplicației</string>
   <string name="manager_prereleases">Utilizați versiuni pre-lansare</string>
-  <string name="manager_prereleases_description">Utilizați versiuni pre-lansare ale ReVanced Manager</string>
+  <string name="manager_prereleases_description">Utilizați versiuni pre-lansare ale Repatch Manager</string>
   <string name="prereleases_warning">Versiunile pre-lansare pot fi instabile și pot conține erori. Puteți întâmpina blocări, pierderi de date sau alte probleme neașteptate. Activați aceasta numai dacă sunteți confortabil cu aceste riscuri.</string>
   <string name="changelog">Vizualizați istoricul modificărilor</string>
   <string name="changelog_loading">Se încarcă jurnalul de modificări</string>
   <string name="changelog_download_fail">Eșec la descărcarea jurnalului de modificări: %s</string>
   <string name="changelog_description">Vedeți cele mai recente modificări din această actualizare</string>
-  <string name="battery_optimization_notification">Optimizările bateriei trebuie dezactivate pentru ca ReVanced Manager să funcționeze corect în fundal. Faceți clic aici pentru a dezactiva optimizările.</string>
+  <string name="battery_optimization_notification">Optimizările bateriei trebuie dezactivate pentru ca Repatch Manager să funcționeze corect în fundal. Faceți clic aici pentru a dezactiva optimizările.</string>
   <string name="installing_manager_update">Se instalează actualizarea…</string>
   <string name="downloading_manager_update">Se descarcă actualizarea…</string>
   <string name="download_manager_failed">Eșec la descărcarea actualizării: %s</string>
@@ -471,7 +471,7 @@ Second \"item\" text"</string>
   <string name="update">Actualizare</string>
   <string name="empty">Gol</string>
   <string name="installing_message">Atingeți <b>Actualizare</b> când vi se solicită.
-ReVanced Manager se va închide la actualizare.</string>
+Repatch Manager se va închide la actualizare.</string>
   <string name="no_changelogs_found">Niciun jurnal de modificări găsit</string>
   <string name="just_now">Chiar acum</string>
   <string name="minutes_ago">acum %sm</string>
@@ -487,7 +487,7 @@ ReVanced Manager se va închide la actualizare.</string>
   <string name="no_announcements_found">Nu au fost găsite anunțuri</string>
   <string name="update_check">Se verifică actualizările…</string>
   <string name="dismiss_temporary">Nu acum</string>
-  <string name="update_available_dialog_description">O nouă versiune a ReVanced Manager (%s) este disponibilă.</string>
+  <string name="update_available_dialog_description">O nouă versiune a Repatch Manager (%s) este disponibilă.</string>
   <string name="failed_to_download_update">Eșec la descărcarea actualizării: %s</string>
   <string name="download">Descărcați</string>
   <string name="download_confirmation_metered">Sunteți conectat la o rețea cu taxare pe bază de utilizare, iar furnizorul de servicii vă poate percepe taxe pentru date.

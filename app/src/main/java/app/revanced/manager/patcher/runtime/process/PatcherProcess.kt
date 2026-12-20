@@ -96,6 +96,7 @@ class PatcherProcess() : IPatcherProcess.Stub() {
                 input = File(parameters.inputFile),
                 onEvent = ::onEvent,
                 minLogLevel = parameters.minLogLevel,
+                autoSkipFailedPatches = parameters.autoSkipFailedPatches,
             )
 
             session.use {

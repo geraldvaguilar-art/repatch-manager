@@ -25,16 +25,25 @@ class PreferencesManager(
     val completedOnboarding = booleanPreference("completed_onboarding", false)
     val readAnnouncements = longSetPreference("read_announcements", emptySet())
     val selectedAnnouncementTags = stringSetPreference("selected_announcement_tags", setOf("revanced", "manager"))
-    val managerAutoUpdates = booleanPreference("manager_auto_updates", false)
+    val managerAutoUpdates = booleanPreference("manager_auto_updates", true)
     val showManagerUpdateDialogOnLaunch = booleanPreference("show_manager_update_dialog_on_launch", true)
     val useManagerPrereleases = booleanPreference("manager_prereleases", false)
     val usePatchesPrereleases = booleanPreference("patches_prereleases", false)
     val useDownloaderPrerelease = booleanPreference("downloader_prereleases", false)
 
-    val disablePatchVersionCompatCheck = booleanPreference("disable_patch_version_compatibility_check", false)
-    val disableSelectionWarning = booleanPreference("disable_selection_warning", false)
+    // Repatch: the safeguards are relaxed by default so the latest app versions can be patched right away.
+    val disablePatchVersionCompatCheck = booleanPreference("disable_patch_version_compatibility_check", true)
+    val disableSelectionWarning = booleanPreference("disable_selection_warning", true)
     val disableUniversalPatchCheck = booleanPreference("disable_patch_universal_check", false)
-    val suggestedVersionSafeguard = booleanPreference("suggested_version_safeguard", true)
+    val suggestedVersionSafeguard = booleanPreference("suggested_version_safeguard", false)
+
+    // Repatch: skip patches that fail and patch again from a clean state with the rest.
+    val autoSkipFailedPatches = booleanPreference("auto_skip_failed_patches", true)
+
+    // Repatch: periodically check patch sources for updates and post a notification.
+    val patchUpdateNotifications = booleanPreference("patch_update_notifications", true)
+    val lastNotifiedPatchUpdates = stringSetPreference("last_notified_patch_updates", emptySet())
+    val askedNotificationPermission = booleanPreference("asked_notification_permission", false)
 
     val showDeveloperSettings = booleanPreference("show_developer_settings", context.isDebuggable)
 

@@ -14,7 +14,7 @@ Second \"item\" text"</string>
 
 -->
 <resources>
-  <string name="app_name">ReVanced Manager</string>
+  <string name="app_name">Repatch Manager</string>
   <string name="patcher">Atualizador</string>
   <string name="patches">Patches</string>
   <string name="cli">CLI</string>
@@ -22,23 +22,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">Bem-vindo ao</string>
   <string name="onboarding_welcome_back">Olá! É o novo</string>
   <string name="onboarding_apps_subtitle">Você pode selecionar um aplicativo para corrigir agora ou fazer isso mais tarde</string>
-  <string name="onboarding_updates_subtitle">Configure as atualizações automáticas para manter o ReVanced Manager e os patches atualizados</string>
-  <string name="onboarding_updates_note">O ReVanced Manager irá se conectar a %s para baixar as versões iniciais se o seu dispositivo estiver conectado à internet.</string>
+  <string name="onboarding_updates_subtitle">Configure as atualizações automáticas para manter o Repatch Manager e os patches atualizados</string>
+  <string name="onboarding_updates_note">O Repatch Manager irá se conectar a %s para baixar as versões iniciais se o seu dispositivo estiver conectado à internet.</string>
   <string name="retry">Tentar novamente</string>
   <string name="onboarding_skip">Pular por enquanto</string>
   <string name="onboarding_recommended_version">Versão recomendada: %s</string>
   <string name="onboarding_permissions_skip_title">Pular permissões?</string>
   <string name="onboarding_permissions_skip_description">Sem as permissões necessárias, alguns recursos podem não funcionar corretamente. Você pode concedê-las mais tarde nas configurações do aplicativo.</string>
   <string name="onboarding_permissions_skip_anyway">Pular mesmo assim</string>
-  <string name="onboarding_permissions_subtitle">O ReVanced Manager precisa de algumas permissões para funcionar corretamente</string>
+  <string name="onboarding_permissions_subtitle">O Repatch Manager precisa de algumas permissões para funcionar corretamente</string>
   <string name="permission_install_apps">Instalar aplicativos desconhecidos</string>
   <string name="permission_install_apps_description">Necessário para instalar aplicativos com patches</string>
   <string name="permission_notifications">Notificações</string>
   <string name="permission_battery">Otimização de bateria</string>
   <string name="permission_battery_description">Impede que a aplicação de patches seja interrompida em segundo plano</string>
   <string name="permission_grant">Conceder</string>
-  <string name="downloader_host_permission_label">Host de downloader do ReVanced Manager</string>
-  <string name="downloader_host_permission_description">Usado para controlar o acesso aos downloaders do ReVanced Manager. Apenas o ReVanced Manager possui isso.</string>
+  <string name="downloader_host_permission_label">Host de downloader do Repatch Manager</string>
+  <string name="downloader_host_permission_description">Usado para controlar o acesso aos downloaders do Repatch Manager. Apenas o Repatch Manager possui isso.</string>
   <string name="toast_copied_to_clipboard">Copiado!</string>
   <string name="copy_to_clipboard">Copiar para área de transferência</string>
   <string name="dashboard">Painel</string>
@@ -89,13 +89,13 @@ Second \"item\" text"</string>
   <string name="apk_source_downloaded">Já baixado</string>
   <string name="legacy_import_failed">Não foi possível importar configurações legadas</string>
   <string name="auto_updates_dialog_title">Configurar atualizações</string>
-  <string name="auto_updates_dialog_description">Você deseja que o ReVanced Manager verifique periodicamente por atualizações para os seguintes componentes?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Você deseja que o Repatch Manager verifique periodicamente por atualizações para os seguintes componentes?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">Patches do ReVanced</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: Baixadores</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: Baixadores</string>
   <string name="auto_updates_dialog_note">Essas configurações podem ser alteradas mais tarde.
 
-    O ReVanced Manager irá se conectar a %s para baixar as versões iniciais se o seu dispositivo estiver conectado à internet.</string>
+    O Repatch Manager irá se conectar a %s para baixar as versões iniciais se o seu dispositivo estiver conectado à internet.</string>
   <string name="announcements_filter_tag">Filtrar por tag</string>
   <string name="announcements_show_archived">Mostrar arquivados</string>
   <string name="general">Geral</string>
@@ -203,13 +203,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_description">Tem certeza de que deseja excluir os aplicativos selecionados?</string>
   <string name="downloader_delete_single_description">Tem certeza de que deseja excluir \"%s\"?</string>
   <string name="downloader_settings_no_apps">Nenhum aplicativo baixado encontrado.</string>
-  <string name="downloader_settings_no_apps_description">Aplicativos baixados através do ReVanced Manager aparecerão aqui.</string>
+  <string name="downloader_settings_no_apps_description">Aplicativos baixados através do Repatch Manager aparecerão aqui.</string>
   <string name="downloader_url">URL do Downloader</string>
   <string name="downloader_add">Adicionar Downloader</string>
   <string name="select_downloader_type_dialog_description">Adicionar novos downloaders de URL ou arquivos locais</string>
   <string name="local_downloaders_description">Adicionar downloaders do armazenamento local.</string>
   <string name="remote_downloaders_description">Adicionar downloaders da URL. Pode ser atualizado automaticamente.</string>
-  <string name="install_revanced_downloaders">Instale downloaders para obter aplicativos diretamente no ReVanced Manager.</string>
+  <string name="install_revanced_downloaders">Instale downloaders para obter aplicativos diretamente no Repatch Manager.</string>
   <string name="install_revanced_downloader">Instalar Downloaders do ReVanced</string>
   <string name="cancel_downloader_install_title">Cancelar instalação de downloaders?</string>
   <string name="cancel_downloader_install_description">Uma instalação de downloaders está em andamento. Se você sair agora, o download será cancelado.</string>
@@ -262,8 +262,8 @@ Second \"item\" text"</string>
   <string name="api_url">URL da API</string>
   <string name="api_url_description">A API usada para baixar arquivos necessários</string>
   <string name="api_url_dialog_title">Alterar URL da API</string>
-  <string name="api_url_dialog_description">Alterar a URL da API do ReVanced Manager. O ReVanced Manager usa a API para baixar patches e atualizações.</string>
-  <string name="api_url_dialog_warning">O ReVanced Manager se conecta à API para baixar patches e atualizações. Certifique-se de que você confia nele.</string>
+  <string name="api_url_dialog_description">Alterar a URL da API do Repatch Manager. O Repatch Manager usa a API para baixar patches e atualizações.</string>
+  <string name="api_url_dialog_warning">O Repatch Manager se conecta à API para baixar patches e atualizações. Certifique-se de que você confia nele.</string>
   <string name="api_url_dialog_save">Definir</string>
   <string name="api_url_dialog_reset">Redefinir URL da API</string>
   <string name="device">Dispositivo</string>
@@ -433,8 +433,8 @@ Second \"item\" text"</string>
   <string name="patches_delete_multiple_dialog_description">Tem certeza de que deseja excluir os patches selecionados?</string>
   <string name="announcements">Anúncios</string>
   <string name="archive">Arquivo</string>
-  <string name="about_revanced_manager">Sobre ReVanced Manager</string>
-  <string name="revanced_manager_description">ReVanced Manager é um aplicativo Android que usa o ReVanced Patcher para aplicar patches em aplicativos Android. Ele permite baixar e aplicar patches em aplicativos com patches personalizados e gerenciar o processo de aplicação de patches.</string>
+  <string name="about_revanced_manager">Sobre Repatch Manager</string>
+  <string name="revanced_manager_description">Repatch Manager é um aplicativo Android que usa o ReVanced Patcher para aplicar patches em aplicativos Android. Ele permite baixar e aplicar patches em aplicativos com patches personalizados e gerenciar o processo de aplicação de patches.</string>
   <string name="developer_options_taps">%d toques restantes</string>
   <string name="developer_options_enabled">Opções do desenvolvedor ativadas</string>
   <string name="developer_options_already_enabled">As opções do desenvolvedor já estão ativadas</string>
@@ -448,17 +448,17 @@ Second \"item\" text"</string>
   <string name="view_update">Ver atualização</string>
   <string name="manual_update_check_description">Verificar atualizações manualmente</string>
   <string name="update_checking_manager">Verificar atualizações ao iniciar</string>
-  <string name="update_checking_manager_description">Verificar novas versões do ReVanced Manager quando o aplicativo iniciar</string>
+  <string name="update_checking_manager_description">Verificar novas versões do Repatch Manager quando o aplicativo iniciar</string>
   <string name="update_checking_downloader">Verificar atualizações dos Downloaders do ReVanced no lançamento</string>
   <string name="update_checking_downloader_description">Verificar atualizações dos Downloaders do ReVanced instalados quando o aplicativo iniciar</string>
   <string name="manager_prereleases">Usar pré-lançamentos</string>
-  <string name="manager_prereleases_description">Usar versões de pré-lançamento do ReVanced Manager</string>
+  <string name="manager_prereleases_description">Usar versões de pré-lançamento do Repatch Manager</string>
   <string name="prereleases_warning">Versões de pré-lançamento podem ser instáveis e conter bugs. Você pode experimentar falhas, perda de dados ou outros problemas inesperados. Habilite isso apenas se você se sentir confortável com esses riscos.</string>
   <string name="changelog">Ver registro de alterações</string>
   <string name="changelog_loading">Carregando registro de alterações</string>
   <string name="changelog_download_fail">Falha ao baixar registro de alterações: %s</string>
   <string name="changelog_description">Confira as últimas alterações nesta atualização</string>
-  <string name="battery_optimization_notification">As otimizações de bateria devem ser desativadas para que o ReVanced Manager funcione corretamente em segundo plano. Clique aqui para desativar as otimizações.</string>
+  <string name="battery_optimization_notification">As otimizações de bateria devem ser desativadas para que o Repatch Manager funcione corretamente em segundo plano. Clique aqui para desativar as otimizações.</string>
   <string name="installing_manager_update">Instalando atualização…</string>
   <string name="downloading_manager_update">Baixando atualização…</string>
   <string name="download_manager_failed">Falha ao baixar atualização: %s</string>
@@ -468,7 +468,7 @@ Second \"item\" text"</string>
   <string name="update">Atualizar</string>
   <string name="empty">Vazio</string>
   <string name="installing_message">Toque em <b>Atualizar</b> quando solicitado.
-ReVanced Manager será fechado durante a atualização.</string>
+Repatch Manager será fechado durante a atualização.</string>
   <string name="no_changelogs_found">Nenhum registro de alterações encontrado</string>
   <string name="just_now">Agora mesmo</string>
   <string name="minutes_ago">Há %sm</string>
@@ -484,7 +484,7 @@ ReVanced Manager será fechado durante a atualização.</string>
   <string name="no_announcements_found">Nenhum anúncio encontrado</string>
   <string name="update_check">Verificando atualizações…</string>
   <string name="dismiss_temporary">Agora não</string>
-  <string name="update_available_dialog_description">Uma nova versão do ReVanced Manager (%s) está disponível.</string>
+  <string name="update_available_dialog_description">Uma nova versão do Repatch Manager (%s) está disponível.</string>
   <string name="failed_to_download_update">Falha ao baixar atualização: %s</string>
   <string name="download">Baixar</string>
   <string name="download_confirmation_metered">Você está atualmente em uma conexão limitada e podem ser aplicadas taxas de dados da sua operadora.

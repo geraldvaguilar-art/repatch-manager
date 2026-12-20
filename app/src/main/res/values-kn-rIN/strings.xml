@@ -18,23 +18,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">ಸ್ವಾಗತ</string>
   <string name="onboarding_welcome_back">ಹಾಯ್! ಇದು ಹೊಸ</string>
   <string name="onboarding_apps_subtitle">ನೀವು ಈಗ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪ್ಯಾಚ್ ಮಾಡಲು ಆಯ್ಕೆ ಮಾಡಬಹುದು ಅಥವಾ ಅದನ್ನು ನಂತರ ಮಾಡಬಹುದು</string>
-  <string name="onboarding_updates_subtitle">ReVanced Manager ಮತ್ತು ಪ್ಯಾಚ್‌ಗಳನ್ನು ನವೀಕೃತವಾಗಿಡಲು ಸ್ವಯಂಚಾಲಿತ ನವೀಕರಣಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ</string>
-  <string name="onboarding_updates_note">ನಿಮ್ಮ ಸಾಧನವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದರೆ, ಆರಂಭಿಕ ಆವೃತ್ತಿಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ReVanced Manager %s ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.</string>
+  <string name="onboarding_updates_subtitle">Repatch Manager ಮತ್ತು ಪ್ಯಾಚ್‌ಗಳನ್ನು ನವೀಕೃತವಾಗಿಡಲು ಸ್ವಯಂಚಾಲಿತ ನವೀಕರಣಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ</string>
+  <string name="onboarding_updates_note">ನಿಮ್ಮ ಸಾಧನವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದರೆ, ಆರಂಭಿಕ ಆವೃತ್ತಿಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು Repatch Manager %s ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.</string>
   <string name="retry">ಮರುಪ್ರಯತ್ನಿಸಿ</string>
   <string name="onboarding_skip">ಸದ್ಯಕ್ಕೆ ಬಿಟ್ಟುಬಿಡಿ</string>
   <string name="onboarding_recommended_version">ಶಿಫಾರಸು ಮಾಡಲಾದ ಆವೃತ್ತಿ: %s</string>
   <string name="onboarding_permissions_skip_title">ಅನುಮತಿಗಳನ್ನು ಬಿಟ್ಟುಬಿಡಬೇಕೆ?</string>
   <string name="onboarding_permissions_skip_description">ಅಗತ್ಯವಿರುವ ಅನುಮತಿಗಳಿಲ್ಲದೆ, ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳು ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸದೇ ಇರಬಹುದು. ನೀವು ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅವುಗಳನ್ನು ನಂತರ ನೀಡಬಹುದು.</string>
   <string name="onboarding_permissions_skip_anyway">ಹೇಗಾದರೂ ಬಿಟ್ಟುಬಿಡಿ</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಕೆಲವು ಅನುಮತಿಗಳ ಅಗತ್ಯವಿದೆ</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಕೆಲವು ಅನುಮತಿಗಳ ಅಗತ್ಯವಿದೆ</string>
   <string name="permission_install_apps">ಅಜ್ಞಾತ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಿ</string>
   <string name="permission_install_apps_description">ಪ್ಯಾಚ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಲು ಅಗತ್ಯವಿದೆ</string>
   <string name="permission_notifications">ಅಧಿಸೂಚನೆಗಳು</string>
   <string name="permission_battery">ಬ್ಯಾಟರಿ ಆಪ್ಟಿಮೈಸೇಶನ್</string>
   <string name="permission_battery_description">ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಪ್ಯಾಚಿಂಗ್‌ಗೆ ಅಡ್ಡಿಯಾಗುವುದನ್ನು ತಡೆಯುತ್ತದೆ</string>
   <string name="permission_grant">ಅನುಮತಿ ನೀಡಿ</string>
-  <string name="downloader_host_permission_label">ReVanced Manager ಡೌನ್‌ಲೋಡರ್ ಹೋಸ್ಟ್</string>
-  <string name="downloader_host_permission_description">ReVanced Manager ಡೌನ್‌ಲೋಡರ್‌ಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ನಿಯಂತ್ರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ. ಕೇವಲ ReVanced Manager ಮಾತ್ರ ಇದನ್ನು ಹೊಂದಿದೆ.</string>
+  <string name="downloader_host_permission_label">Repatch Manager ಡೌನ್‌ಲೋಡರ್ ಹೋಸ್ಟ್</string>
+  <string name="downloader_host_permission_description">Repatch Manager ಡೌನ್‌ಲೋಡರ್‌ಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ನಿಯಂತ್ರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ. ಕೇವಲ Repatch Manager ಮಾತ್ರ ಇದನ್ನು ಹೊಂದಿದೆ.</string>
   <string name="fab_patch_app">ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪ್ಯಾಚ್ ಮಾಡಿ</string>
   <string name="fab_add_patches">ಪ್ಯಾಚ್‌ಗಳನ್ನು ಸೇರಿಸಿ</string>
   <string name="new_downloader_notification">ಹೊಸ ಡೌನ್‌ಲೋಡರ್(ಗಳು) ಲಭ್ಯವಿದೆ. ಅವುಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲು ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ.</string>
@@ -52,13 +52,13 @@ Second \"item\" text"</string>
   <string name="apk_source_auto_downloader">ಸ್ವಯಂ · ಲಭ್ಯವಿರುವ ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಬಳಸಿಕೊಂಡು</string>
   <string name="apk_source_auto_storage">ಸ್ವಯಂ · ಸಂಗ್ರಹಣೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿ</string>
   <string name="apk_source_downloaded">ಈಗಾಗಲೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ</string>
-  <string name="auto_updates_dialog_description">ReVanced Manager ಈ ಕೆಳಗಿನ ಘಟಕಗಳಿಗೆ ನವೀಕರಣಗಳನ್ನು ನಿಯತಕಾಲಿಕವಾಗಿ ಪರಿಶೀಲಿಸಬೇಕೆಂದು ನೀವು ಬಯಸುತ್ತೀರಾ?</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">Repatch Manager ಈ ಕೆಳಗಿನ ಘಟಕಗಳಿಗೆ ನವೀಕರಣಗಳನ್ನು ನಿಯತಕಾಲಿಕವಾಗಿ ಪರಿಶೀಲಿಸಬೇಕೆಂದು ನೀವು ಬಯಸುತ್ತೀರಾ?</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced ಪ್ಯಾಚ್‌ಗಳು</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: ಡೌನ್‌ಲೋಡರ್‌ಗಳು</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: ಡೌನ್‌ಲೋಡರ್‌ಗಳು</string>
   <string name="auto_updates_dialog_note">ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಂತರ ಬದಲಾಯಿಸಬಹುದು.
 
-    ನಿಮ್ಮ ಸಾಧನವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದರೆ, ಆರಂಭಿಕ ಆವೃತ್ತಿಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ReVanced Manager %s ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.</string>
+    ನಿಮ್ಮ ಸಾಧನವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದರೆ, ಆರಂಭಿಕ ಆವೃತ್ತಿಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು Repatch Manager %s ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.</string>
   <string name="announcements_filter_tag">ಟ್ಯಾಗ್ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ</string>
   <string name="announcements_show_archived">ಆರ್ಕೈವ್ ಮಾಡಿದವುಗಳನ್ನು ತೋರಿಸಿ</string>
   <string name="updates_description">ನವೀಕರಣಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಬದಲಾವಣೆ ದಾಖಲೆಯನ್ನು ವೀಕ್ಷಿಸಿ</string>
@@ -84,13 +84,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_title">ಆಯ್ಕೆಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಳಿಸಿ</string>
   <string name="downloader_delete_apps_description">ಆಯ್ಕೆಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿದ್ದೀರಾ?</string>
   <string name="downloader_delete_single_description">ನೀವು \"%s\" ಅನ್ನು ಅಳಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುತ್ತೀರಾ?</string>
-  <string name="downloader_settings_no_apps_description">ReVanced Manager ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+  <string name="downloader_settings_no_apps_description">Repatch Manager ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
   <string name="downloader_url">ಡೌನ್‌ಲೋಡರ್ URL</string>
   <string name="downloader_add">ಡೌನ್‌ಲೋಡರ್ ಸೇರಿಸಿ</string>
   <string name="select_downloader_type_dialog_description">URL ಅಥವಾ ಸ್ಥಳೀಯ ಫೈಲ್‌ಗಳಿಂದ ಹೊಸ ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸೇರಿಸಿ</string>
   <string name="local_downloaders_description">ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆಯಿಂದ ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸೇರಿಸಿ.</string>
   <string name="remote_downloaders_description">URL ನಿಂದ ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸೇರಿಸಿ. ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಿಸಬಹುದು.</string>
-  <string name="install_revanced_downloaders">ReVanced Manager ಒಳಗೆ ನೇರವಾಗಿ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಪಡೆಯಲು ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಿ.</string>
+  <string name="install_revanced_downloaders">Repatch Manager ಒಳಗೆ ನೇರವಾಗಿ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಪಡೆಯಲು ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಿ.</string>
   <string name="install_revanced_downloader">ReVanced ಡೌನ್‌ಲೋಡರ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಿ</string>
   <string name="cancel_downloader_install_title">ಡೌನ್‌ಲೋಡರ್‌ಗಳ ಸ್ಥಾಪನೆಯನ್ನು ರದ್ದುಗೊಳಿಸಬೇಕೆ?</string>
   <string name="cancel_downloader_install_description">ಡೌನ್‌ಲೋಡರ್‌ಗಳ ಸ್ಥಾಪನೆಯು ಪ್ರಗತಿಯಲ್ಲಿದೆ. ನೀವು ಈಗ ಹೊರಟರೆ, ಡೌನ್‌ಲೋಡ್ ರದ್ದುಗೊಳ್ಳುತ್ತದೆ.</string>

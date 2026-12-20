@@ -1,15 +1,20 @@
 package app.revanced.manager.domain.repository
 
 import app.revanced.manager.BuildConfig
-import app.revanced.manager.network.api.ReVancedAPI
+import app.revanced.manager.domain.manager.PreferencesManager
 import app.revanced.manager.network.dto.ReVancedAsset
-import app.revanced.manager.network.utils.getOrThrow
+import app.revanced.manager.network.github.GitHubReleases
+import app.revanced.manager.network.service.HttpService
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.datetime.LocalDateTime
 
+/**
+ * Repatch: updates of the manager itself come from this fork's GitHub releases.
+ */
 class ManagerUpdateRepository(
-    private val reVancedAPI: ReVancedAPI
+    private val http: HttpService,
+    private val prefs: PreferencesManager,
 ) {
     private val asset: ReVancedAsset? = null
     private val _releasedAt = MutableStateFlow<LocalDateTime?>(null)
@@ -21,7 +26,10 @@ class ManagerUpdateRepository(
     val version = _version.asStateFlow()
 
     suspend fun refresh(): ReVancedAsset {
-        val update = reVancedAPI.getLatestAppInfo().getOrThrow()
+        val (owner, repo) = BuildConfig.GITHUB_REPOSITORY.split('/', limit = 2)
+        val update = with(GitHubReleases) {
+            http.latestRelease(owner, repo, prefs.useManagerPrereleases.get()).toAsset()
+        }
 
         _releasedAt.value = update.createdAt
         _version.value = update.version

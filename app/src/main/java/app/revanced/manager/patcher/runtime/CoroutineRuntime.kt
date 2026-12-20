@@ -68,6 +68,7 @@ class CoroutineRuntime(context: Context) : Runtime(context) {
             File(inputFile),
             onEvent,
             minLogLevel,
+            prefs.autoSkipFailedPatches.get(),
         )
 
         session.use { s ->

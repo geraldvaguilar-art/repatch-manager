@@ -137,10 +137,8 @@ fun DashboardScreen(
         suggestedVersionSafeguard
     ) {
         derivedStateOf {
-            disablePatchVersionCompatCheck ||
-                    disableSelectionWarning ||
-                    disableUniversalPatchCheck ||
-                    !suggestedVersionSafeguard
+            // Repatch: version and selection safeguards are relaxed by default, so only flag the extra one.
+            disableUniversalPatchCheck
         }
     }
     val hasUpdate by vm.hasUpdate.collectAsStateWithLifecycle()

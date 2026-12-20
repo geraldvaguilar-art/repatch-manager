@@ -10,6 +10,7 @@ import app.revanced.manager.domain.manager.PreferencesManager
 import app.revanced.manager.domain.repository.DownloadedAppRepository
 import app.revanced.manager.domain.repository.DownloaderRepository
 import app.revanced.manager.domain.repository.PatchBundleRepository
+import app.revanced.manager.domain.worker.PatchUpdateCheckWorker
 import app.revanced.manager.util.tag
 import kotlinx.coroutines.Dispatchers
 import coil.Coil
@@ -73,6 +74,10 @@ class ManagerApplication : Application() {
 
         scope.launch {
             prefs.preload()
+            PatchUpdateCheckWorker.schedule(
+                this@ManagerApplication,
+                prefs.patchUpdateNotifications.get()
+            )
         }
         scope.launch(Dispatchers.Default) {
             downloaderRepository.reload()

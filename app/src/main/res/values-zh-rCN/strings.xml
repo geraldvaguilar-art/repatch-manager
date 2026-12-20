@@ -14,7 +14,7 @@ Second \"item\" text"</string>
 
 -->
 <resources>
-  <string name="app_name">ReVanced Manager</string>
+  <string name="app_name">Repatch Manager</string>
   <string name="patcher">修补程序</string>
   <string name="patches">补丁</string>
   <string name="cli">CLI</string>
@@ -22,23 +22,23 @@ Second \"item\" text"</string>
   <string name="onboarding_welcome_to">欢迎来到</string>
   <string name="onboarding_welcome_back">你好！这是新的</string>
   <string name="onboarding_apps_subtitle">您可以现在选择要修补的应用程序，或稍后再进行</string>
-  <string name="onboarding_updates_subtitle">配置自动更新，以使 ReVanced Manager 和补丁保持最新</string>
-  <string name="onboarding_updates_note">ReVanced Manager 将连接到 %s 以便下载初始版本，如果您的设备已连接到互联网。</string>
+  <string name="onboarding_updates_subtitle">配置自动更新，以使 Repatch Manager 和补丁保持最新</string>
+  <string name="onboarding_updates_note">Repatch Manager 将连接到 %s 以便下载初始版本，如果您的设备已连接到互联网。</string>
   <string name="retry">重试</string>
   <string name="onboarding_skip">暂时跳过</string>
   <string name="onboarding_recommended_version">推荐版本：%s</string>
   <string name="onboarding_permissions_skip_title">跳过权限？</string>
   <string name="onboarding_permissions_skip_description">如果没有所需的权限，某些功能可能无法正常工作。您可以在应用设置中稍后授予它们。</string>
   <string name="onboarding_permissions_skip_anyway">仍然跳过</string>
-  <string name="onboarding_permissions_subtitle">ReVanced Manager 需要一些权限才能正常工作</string>
+  <string name="onboarding_permissions_subtitle">Repatch Manager 需要一些权限才能正常工作</string>
   <string name="permission_install_apps">安装未知应用</string>
   <string name="permission_install_apps_description">安装修补后的应用所需</string>
   <string name="permission_notifications">通知</string>
   <string name="permission_battery">电池优化</string>
   <string name="permission_battery_description">防止在后台修补被中断</string>
   <string name="permission_grant">授予</string>
-  <string name="downloader_host_permission_label">ReVanced Manager 下载器主机</string>
-  <string name="downloader_host_permission_description">用于控制对 ReVanced Manager 下载器的访问。只有 ReVanced Manager 拥有此权限。</string>
+  <string name="downloader_host_permission_label">Repatch Manager 下载器主机</string>
+  <string name="downloader_host_permission_description">用于控制对 Repatch Manager 下载器的访问。只有 Repatch Manager 拥有此权限。</string>
   <string name="toast_copied_to_clipboard">已复制！</string>
   <string name="copy_to_clipboard">复制到剪贴板</string>
   <string name="dashboard">仪表盘</string>
@@ -89,13 +89,13 @@ Second \"item\" text"</string>
   <string name="apk_source_downloaded">已下载</string>
   <string name="legacy_import_failed">无法导入旧版设置</string>
   <string name="auto_updates_dialog_title">配置更新</string>
-  <string name="auto_updates_dialog_description">您希望 ReVanced Manager 定期检查以下组件的更新吗？</string>
-  <string name="auto_updates_dialog_manager">ReVanced Manager</string>
+  <string name="auto_updates_dialog_description">您希望 Repatch Manager 定期检查以下组件的更新吗？</string>
+  <string name="auto_updates_dialog_manager">Repatch Manager</string>
   <string name="auto_updates_dialog_patches">ReVanced 补丁</string>
-  <string name="auto_updates_dialog_downloaders">ReVanced Manager: 下载器</string>
+  <string name="auto_updates_dialog_downloaders">Repatch Manager: 下载器</string>
   <string name="auto_updates_dialog_note">这些设置稍后可以更改。
 
-    ReVanced Manager 将连接到 %s 以便下载初始版本，如果您的设备已连接到互联网。</string>
+    Repatch Manager 将连接到 %s 以便下载初始版本，如果您的设备已连接到互联网。</string>
   <string name="announcements_filter_tag">按标签筛选</string>
   <string name="announcements_show_archived">显示已存档</string>
   <string name="general">通用</string>
@@ -213,13 +213,13 @@ Second \"item\" text"</string>
   <string name="downloader_delete_apps_description">您确定要删除选定的应用吗？</string>
   <string name="downloader_delete_single_description">您确定要删除“%s”吗？</string>
   <string name="downloader_settings_no_apps">未找到已下载的应用。</string>
-  <string name="downloader_settings_no_apps_description">通过 ReVanced Manager 下载的应用将显示在此处。</string>
+  <string name="downloader_settings_no_apps_description">通过 Repatch Manager 下载的应用将显示在此处。</string>
   <string name="downloader_url">下载器URL</string>
   <string name="downloader_add">添加下载器</string>
   <string name="select_downloader_type_dialog_description">从URL或本地文件添加新的下载器</string>
   <string name="local_downloaders_description">从本地存储添加下载器。</string>
   <string name="remote_downloaders_description">从URL添加下载器。可自动更新。</string>
-  <string name="install_revanced_downloaders">安装下载器以便直接在 ReVanced Manager 中获取应用。</string>
+  <string name="install_revanced_downloaders">安装下载器以便直接在 Repatch Manager 中获取应用。</string>
   <string name="install_revanced_downloader">安装 ReVanced 下载器</string>
   <string name="cancel_downloader_install_title">取消下载器安装？</string>
   <string name="cancel_downloader_install_description">正在进行下载器安装。如果您现在离开，下载将被取消。</string>
@@ -272,8 +272,8 @@ Second \"item\" text"</string>
   <string name="api_url">API URL</string>
   <string name="api_url_description">用于下载必要文件的 API</string>
   <string name="api_url_dialog_title">更改 API URL</string>
-  <string name="api_url_dialog_description">更改 ReVanced Manager 的 API URL。ReVanced Manager 使用 API 下载补丁和更新。</string>
-  <string name="api_url_dialog_warning">ReVanced Manager 连接到 API 下载补丁和更新。请确保您信任它。</string>
+  <string name="api_url_dialog_description">更改 Repatch Manager 的 API URL。Repatch Manager 使用 API 下载补丁和更新。</string>
+  <string name="api_url_dialog_warning">Repatch Manager 连接到 API 下载补丁和更新。请确保您信任它。</string>
   <string name="api_url_dialog_save">设置</string>
   <string name="api_url_dialog_reset">重置 API URL</string>
   <string name="device">设备</string>
@@ -443,8 +443,8 @@ Second \"item\" text"</string>
   <string name="patches_delete_multiple_dialog_description">您确定要删除选定的补丁吗？</string>
   <string name="announcements">公告</string>
   <string name="archive">归档</string>
-  <string name="about_revanced_manager">关于 ReVanced Manager</string>
-  <string name="revanced_manager_description">ReVanced Manager 是一款 Android 应用程序，它使用 ReVanced Patcher 为 Android 应用程序打补丁。它允许您下载并使用自定义补丁为应用程序打补丁，并管理打补丁的过程。</string>
+  <string name="about_revanced_manager">关于 Repatch Manager</string>
+  <string name="revanced_manager_description">Repatch Manager 是一款 Android 应用程序，它使用 ReVanced Patcher 为 Android 应用程序打补丁。它允许您下载并使用自定义补丁为应用程序打补丁，并管理打补丁的过程。</string>
   <string name="developer_options_taps">剩余 %d 次点击</string>
   <string name="developer_options_enabled">开发者选项已启用</string>
   <string name="developer_options_already_enabled">开发者选项已启用</string>
@@ -458,17 +458,17 @@ Second \"item\" text"</string>
   <string name="view_update">查看更新</string>
   <string name="manual_update_check_description">手动检查更新</string>
   <string name="update_checking_manager">启动时检查更新</string>
-  <string name="update_checking_manager_description">应用程序启动时检查 ReVanced Manager 的新版本</string>
+  <string name="update_checking_manager_description">应用程序启动时检查 Repatch Manager 的新版本</string>
   <string name="update_checking_downloader">启动时检查 ReVanced 下载器更新</string>
   <string name="update_checking_downloader_description">应用启动时检查已安装的 ReVanced 下载器更新</string>
   <string name="manager_prereleases">使用预发布版本</string>
-  <string name="manager_prereleases_description">使用 ReVanced Manager 的预发布版本</string>
+  <string name="manager_prereleases_description">使用 Repatch Manager 的预发布版本</string>
   <string name="prereleases_warning">预发布版本可能不稳定并包含错误。您可能会遇到崩溃、数据丢失或其他意外问题。如果您能接受这些风险，才启用此功能。</string>
   <string name="changelog">查看更新日志</string>
   <string name="changelog_loading">正在加载更新日志</string>
   <string name="changelog_download_fail">下载更新日志失败：%s</string>
   <string name="changelog_description">查看此更新中的最新更改</string>
-  <string name="battery_optimization_notification">必须关闭电池优化，ReVanced Manager 才能在后台正常工作。点击此处关闭优化。</string>
+  <string name="battery_optimization_notification">必须关闭电池优化，Repatch Manager 才能在后台正常工作。点击此处关闭优化。</string>
   <string name="installing_manager_update">正在安装更新…</string>
   <string name="downloading_manager_update">正在下载更新…</string>
   <string name="download_manager_failed">下载更新失败：%s</string>
@@ -478,7 +478,7 @@ Second \"item\" text"</string>
   <string name="update">更新</string>
   <string name="empty">空</string>
   <string name="installing_message">出现提示时，轻触<b>更新</b>。
-ReVanced Manager 更新时将关闭。</string>
+Repatch Manager 更新时将关闭。</string>
   <string name="no_changelogs_found">未找到更新日志</string>
   <string name="just_now">刚刚</string>
   <string name="minutes_ago">%s分钟前</string>
@@ -494,7 +494,7 @@ ReVanced Manager 更新时将关闭。</string>
   <string name="no_announcements_found">未找到任何公告</string>
   <string name="update_check">正在检查更新…</string>
   <string name="dismiss_temporary">暂不</string>
-  <string name="update_available_dialog_description">ReVanced Manager (%s) 的新版本可用。</string>
+  <string name="update_available_dialog_description">Repatch Manager (%s) 的新版本可用。</string>
   <string name="failed_to_download_update">下载更新失败：%s</string>
   <string name="download">下载</string>
   <string name="download_confirmation_metered">您当前使用的是按流量计费的网络连接，您的服务提供商可能会收取流量费用。
