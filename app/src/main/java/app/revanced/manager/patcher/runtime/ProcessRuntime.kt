@@ -28,7 +28,7 @@ import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.withTimeoutOrNull
 import org.koin.core.component.inject
 
 /**
@@ -53,9 +53,11 @@ class ProcessRuntime(private val context: Context) : Runtime(context) {
         }, ContextCompat.RECEIVER_NOT_EXPORTED)
 
         return try {
-            withTimeout(10000L) {
+            // Repatch: withTimeout throws a CancellationException, which only cancelled the child coroutine
+            // and left the patcher screen waiting forever on "Load patches". Throw a real error instead.
+            withTimeoutOrNull(15000L) {
                 binderFuture.await()
-            }
+            } ?: throw ProcessStartException()
         } finally {
             context.unregisterReceiver(receiver)
         }
@@ -182,5 +184,10 @@ class ProcessRuntime(private val context: Context) : Runtime(context) {
      * @param originalStackTrace The stack trace of the original [Exception].
      */
     class RemoteFailureException(val originalStackTrace: String) : Exception()
+
+    /**
+     * The patcher process did not start or did not connect back to the app in time.
+     */
+    class ProcessStartException : Exception("The patcher process did not respond")
 }
 

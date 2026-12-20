@@ -38,6 +38,7 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Update
 import androidx.compose.material.icons.outlined.Apps
+import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.BugReport
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Edit
@@ -103,6 +104,7 @@ enum class DashboardPage(
     val titleResId: Int,
     val icon: ImageVector
 ) {
+    HOME(R.string.tab_home, Icons.Outlined.Home),
     DASHBOARD(R.string.tab_apps, Icons.Outlined.Apps),
     BUNDLES(R.string.tab_patches, Icons.Outlined.Source),
 }
@@ -150,7 +152,7 @@ fun DashboardScreen(
     })
     val composableScope = rememberCoroutineScope()
     val pagerState = rememberPagerState(
-        initialPage = DashboardPage.DASHBOARD.ordinal,
+        initialPage = DashboardPage.HOME.ordinal,
         initialPageOffsetFraction = 0f
     ) { DashboardPage.entries.size }
 
@@ -353,23 +355,6 @@ fun DashboardScreen(
                                 }
                             }
                             TooltipIconButton(
-                                onClick = onAnnouncementsClick,
-                                tooltip = stringResource(R.string.announcements),
-                            ) { contentDescription ->
-                                BadgedBox(
-                                    badge = {
-                                        if (vm.unreadAnnouncement != null) {
-                                            Badge(modifier = Modifier.size(6.dp))
-                                        }
-                                    }
-                                ) {
-                                    Icon(
-                                        Icons.Filled.Notifications,
-                                        contentDescription
-                                    )
-                                }
-                            }
-                            TooltipIconButton(
                                 onClick = onSettingsClick,
                                 tooltip = stringResource(R.string.settings),
                             ) { contentDescription ->
@@ -445,7 +430,9 @@ fun DashboardScreen(
                                 )
                             }
                         } else null,
-                        if (sourceUpdatesAvailable) {
+                        // Repatch: the home page shows the patch status itself.
+                        if (pagerState.currentPage == DashboardPage.HOME.ordinal) null
+                        else if (sourceUpdatesAvailable) {
                             {
                                 NotificationCard(
                                     type = NotificationCardType.WARNING,
@@ -463,22 +450,7 @@ fun DashboardScreen(
                                     onClick = vm::downloadSources
                                 )
                             }
-                        } else null,
-                        vm.unreadAnnouncement?.let { announcement ->
-                            {
-                                NotificationCard(
-                                    title = stringResource(R.string.new_announcement),
-                                    text = announcement.title,
-                                    icon = Icons.Filled.Notifications,
-                                    type = if (announcement.level > 0) NotificationCardType.ERROR else NotificationCardType.NORMAL,
-                                    onClick = {
-                                        vm.markUnreadAnnouncementRead()
-                                        onAnnouncementClick(announcement)
-                                    },
-                                    onDismiss = vm::markUnreadAnnouncementRead
-                                )
-                            }
-                        }
+                        } else null
                     )
 
                     HorizontalPager(
@@ -487,6 +459,25 @@ fun DashboardScreen(
                         modifier = Modifier.fillMaxSize()
                     ) { index ->
                         when (DashboardPage.entries[index]) {
+                            DashboardPage.HOME -> {
+                                HomeScreen(
+                                    sourcesNotDownloaded = sourcesNotDownloaded,
+                                    sourceUpdatesAvailable = sourceUpdatesAvailable,
+                                    onPatchApp = ::onPatchableSelection,
+                                    onDownloadSources = vm::downloadSources,
+                                    onOpenPatches = {
+                                        composableScope.launch {
+                                            pagerState.animateScrollToPage(DashboardPage.BUNDLES.ordinal)
+                                        }
+                                    },
+                                    onOpenApps = {
+                                        composableScope.launch {
+                                            pagerState.animateScrollToPage(DashboardPage.DASHBOARD.ordinal)
+                                        }
+                                    }
+                                )
+                            }
+
                             DashboardPage.DASHBOARD -> {
                                 AppsScreen(
                                     onAppClick = { onAppClick(it.currentPackageName) },

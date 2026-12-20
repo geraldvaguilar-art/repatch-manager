@@ -115,6 +115,8 @@ class PatchUpdateCheckWorker(
             }
 
             val request = PeriodicWorkRequestBuilder<PatchUpdateCheckWorker>(12, TimeUnit.HOURS)
+                // Do not run right at app start, where the app already checks for updates itself.
+                .setInitialDelay(6, TimeUnit.HOURS)
                 .setConstraints(
                     Constraints.Builder()
                         .setRequiredNetworkType(NetworkType.CONNECTED)

@@ -229,7 +229,7 @@ class PatcherWorker(
                 CoroutineRuntime(applicationContext)
             }
 
-            runtime.execute(
+            suspend fun execute(runtime: app.revanced.manager.patcher.runtime.Runtime) = runtime.execute(
                 inputFile.absolutePath,
                 patchedApk.absolutePath,
                 args.packageName,
@@ -238,6 +238,15 @@ class PatcherWorker(
                 args.logger,
                 args.onEvent,
             )
+
+            try {
+                execute(runtime)
+            } catch (e: ProcessRuntime.ProcessStartException) {
+                // Repatch: some devices/Android versions block the separate patcher process.
+                // Fall back to patching inside the app instead of failing.
+                args.logger.warn("The separate patcher process did not start, patching inside the app instead.")
+                execute(CoroutineRuntime(applicationContext))
+            }
 
             runStep(StepId.SignAPK, args.onEvent) {
                 keystoreManager.sign(patchedApk, File(args.output))

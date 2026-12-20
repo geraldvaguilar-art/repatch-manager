@@ -626,4 +626,23 @@ Tap them for more details.</string>
     <string name="remote_source_github_hint">You can also paste a GitHub repository link, e.g. https://github.com/owner/repo</string>
     <string name="patch_source_presets">Quick add</string>
     <string name="patch_source_presets_warning">Third-party sources are maintained by other people and may not be compatible with this version.</string>
+    <string name="tab_home">Home</string>
+    <string name="home_title">What do you want to patch?</string>
+    <string name="home_subtitle">Pick an app, load its APK and you are done.</string>
+    <string name="home_patch_app">Patch %1$s</string>
+    <string name="home_app_details">%1$s · suggested %2$s</string>
+    <string name="home_other_apps">Other apps with patches</string>
+    <string name="home_all_apps">See all apps</string>
+    <string name="home_status_ready">Patches ready</string>
+    <string name="home_status_update">New patches available</string>
+    <string name="home_status_not_downloaded">Patches not downloaded yet</string>
+    <string name="home_status_download">Download</string>
+    <plurals name="home_status_patches">
+        <item quantity="one">%d patch</item>
+        <item quantity="other">%d patches</item>
+    </plurals>
+    <plurals name="home_status_sources">
+        <item quantity="one">%d source</item>
+        <item quantity="other">%d sources</item>
+    </plurals>
 </resources>
