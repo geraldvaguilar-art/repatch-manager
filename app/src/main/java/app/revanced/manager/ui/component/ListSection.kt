@@ -33,7 +33,7 @@ fun ListSection(
         if (title != null) {
             Row(
                 modifier = Modifier
-                    .padding(start = 32.dp, end = 16.dp, top = 16.dp, bottom = 8.dp)
+                    .padding(start = 24.dp, end = 16.dp, top = 20.dp, bottom = 10.dp)
                     .semantics { heading() },
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -46,16 +46,15 @@ fun ListSection(
                 Text(
                     text = title,
                     color = MaterialTheme.colorScheme.primary,
-                    style = MaterialTheme.typography.labelLarge
+                    style = MaterialTheme.typography.titleSmall
                 )
             }
         }
 
+        // Repatch: separate rounded cards with some air between them, like the home page.
         Column(
-            modifier = Modifier
-                .padding(contentPadding)
-                .clip(MaterialTheme.shapes.large),
-            verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
+            modifier = Modifier.padding(contentPadding),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             content()
         }

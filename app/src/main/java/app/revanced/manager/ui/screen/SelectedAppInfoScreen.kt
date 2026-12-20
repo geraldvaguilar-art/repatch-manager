@@ -8,9 +8,31 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.outlined.Extension
+import androidx.compose.material.icons.outlined.FolderOpen
+import androidx.compose.material.icons.outlined.History
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Surface
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.AutoFixHigh
@@ -177,8 +199,9 @@ fun SelectedAppInfoScreen(
                 onBackClick = onBackClick
             )
         },
-        floatingActionButton = {
-            // Hide the FAB when no patches are selected.
+        // Repatch: a big full-width button instead of a floating one.
+        bottomBar = {
+            // Hide the button when no patches are selected.
             if (selectedPatchCount == 0) return@Scaffold
 
             // Only hide the FAB for errors that genuinely block patching.
@@ -188,14 +211,13 @@ fun SelectedAppInfoScreen(
             }
             if (blockingError != null) return@Scaffold
 
-            HapticExtendedFloatingActionButton(
-                text = { Text(stringResource(R.string.patch)) },
-                icon = {
-                    Icon(
-                        Icons.Default.AutoFixHigh,
-                        stringResource(R.string.patch)
-                    )
-                },
+            Button(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .navigationBarsPadding()
+                    .padding(horizontal = 20.dp, vertical = 12.dp)
+                    .height(60.dp),
+                shape = RoundedCornerShape(20.dp),
                 onClick = patchClick@{
                     // If the selected source is Auto (Search) but nothing can be resolved
                     // (no installed app, no downloaded APK, no downloader), prompt the user
@@ -221,7 +243,14 @@ fun SelectedAppInfoScreen(
                         onPatchClick()
                     }
                 }
-            )
+            ) {
+                Icon(Icons.Default.AutoFixHigh, null)
+                Spacer(Modifier.width(10.dp))
+                Text(
+                    stringResource(R.string.patch_selected_count, selectedPatchCount),
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
         },
         modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
     ) { paddingValues ->
@@ -268,16 +297,30 @@ fun SelectedAppInfoScreen(
                 .fillMaxSize()
                 .padding(paddingValues)
         ) {
-            AppInfo(vm.selectedAppInfo, placeholderLabel = packageName) {
-                Text(
-                    version ?: stringResource(R.string.selected_app_meta_any_version),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    style = MaterialTheme.typography.bodyMedium,
-                )
+            // Repatch: the app sits in a hero card like on the home page.
+            Card(
+                shape = RoundedCornerShape(28.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                ),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 8.dp)
+            ) {
+                AppInfo(vm.selectedAppInfo, placeholderLabel = packageName) {
+                    Text(
+                        version ?: stringResource(R.string.selected_app_meta_any_version),
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                }
             }
+            Spacer(Modifier.height(8.dp))
 
             PageItem(
-                R.string.patch_selector_item,
+                icon = Icons.Outlined.Extension,
+                title = R.string.patch_selector_item,
+                description = 
                 stringResource(
                     R.string.patch_selector_item_description,
                     selectedPatchCount
@@ -299,8 +342,9 @@ fun SelectedAppInfoScreen(
                 }
             )
             PageItem(
-                R.string.version,
-                selectedVersionLabel,
+                icon = Icons.Outlined.History,
+                title = R.string.version,
+                description = selectedVersionLabel,
                 warningDescription = if (showVersionCompatibilityWarning) {
                     stringResource(R.string.version_compatibility_warning)
                 } else {
@@ -319,8 +363,9 @@ fun SelectedAppInfoScreen(
                 }
             }
             PageItem(
-                R.string.apk_source_selector_item,
-                when (val app = vm.selectedApp) {
+                icon = Icons.Outlined.FolderOpen,
+                title = R.string.apk_source_selector_item,
+                description = when (val app = vm.selectedApp) {
                     is SelectedApp.Search -> autoSourceSubtitle
                     is SelectedApp.Installed -> stringResource(R.string.apk_source_installed)
                     is SelectedApp.Download -> stringResource(
@@ -371,6 +416,7 @@ fun SelectedAppInfoScreen(
 
 @Composable
 private fun PageItem(
+    icon: ImageVector,
     @StringRes title: Int,
     description: String,
     enabled: Boolean = true,
@@ -378,29 +424,49 @@ private fun PageItem(
     warningColor: Color = Color.Unspecified,
     onClick: () -> Unit
 ) {
-    ListItem(
+    // Repatch: each option is a rounded card with a tonal icon, like the home page.
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = MaterialTheme.colorScheme.surfaceContainer,
         modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(20.dp))
             .clickable(enabled = enabled, onClick = onClick)
             .enabled(enabled)
-            .padding(start = 8.dp),
-        headlineContent = {
-            Text(
-                stringResource(title),
-                color = MaterialTheme.colorScheme.onSurface,
-                style = MaterialTheme.typography.titleLarge
-            )
-        },
-        supportingContent = {
-            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(MaterialTheme.colorScheme.secondaryContainer),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(icon, null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
+            }
+            Spacer(Modifier.width(16.dp))
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    stringResource(title),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.SemiBold
+                )
                 Text(
                     description,
-                    color = MaterialTheme.colorScheme.outline,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     style = MaterialTheme.typography.bodyMedium
                 )
-
                 warningDescription?.let {
                     Text(
-                        text = "(!) $it",
+                        text = it,
                         color = if (warningColor == Color.Unspecified) {
                             MaterialTheme.colorScheme.tertiary
                         } else {
@@ -410,11 +476,13 @@ private fun PageItem(
                     )
                 }
             }
-        },
-        trailingContent = {
-            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null)
+            Icon(
+                Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant
+            )
         }
-    )
+    }
 }
 
 private data class VersionOptions(

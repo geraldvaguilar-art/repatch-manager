@@ -47,7 +47,7 @@ fun SettingsListItem(
 ) {
     val shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1)
     val colors = ListItemDefaults.colors(
-        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+        containerColor = MaterialTheme.colorScheme.surfaceContainer
     )
 
     SegmentedListItem(
@@ -96,7 +96,7 @@ fun SettingsListItem(
 ) {
     val shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1)
     val colors = ListItemDefaults.colors(
-        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+        containerColor = MaterialTheme.colorScheme.surfaceContainer
     )
 
     SegmentedListItem(

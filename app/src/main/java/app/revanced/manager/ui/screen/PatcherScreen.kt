@@ -58,7 +58,10 @@ import app.revanced.manager.ui.component.ShareSheet
 import app.revanced.manager.ui.component.TooltipIconButton
 import app.revanced.manager.ui.component.haptics.HapticExtendedFloatingActionButton
 import app.revanced.manager.ui.component.patcher.InstallPickerDialog
+import app.revanced.manager.ui.component.patcher.PatcherHeroCard
 import app.revanced.manager.ui.component.patcher.Steps
+import app.revanced.manager.ui.model.State
+import app.revanced.manager.patcher.StepId
 import app.revanced.manager.ui.model.StepCategory
 import app.revanced.manager.ui.viewmodel.PatcherViewModel
 import app.revanced.manager.util.APK_MIMETYPE
@@ -220,43 +223,6 @@ fun PatcherScreen(
                         Icon(Icons.Outlined.PostAdd, contentDescription)
                     }
                 },
-                floatingActionButton = {
-                    AnimatedVisibility(visible = canInstall) {
-                        HapticExtendedFloatingActionButton(
-                            tooltip = stringResource(
-                                if (viewModel.installedPackageName == null) R.string.install_app else R.string.open_app
-                            ),
-                            text = {
-                                Text(
-                                    stringResource(if (viewModel.installedPackageName == null) R.string.install_app else R.string.open_app)
-                                )
-                            },
-                            icon = {
-                                viewModel.installedPackageName?.let {
-                                    Icon(
-                                        Icons.AutoMirrored.Outlined.OpenInNew,
-                                        stringResource(R.string.open_app)
-                                    )
-                                } ?: Icon(
-                                    Icons.Outlined.FileDownload,
-                                    stringResource(R.string.install_app)
-                                )
-                            },
-                            onClick = {
-                                if (viewModel.installedPackageName == null)
-                                    if (viewModel.isDeviceRooted()) showInstallPicker = true
-                                    else viewModel.install(InstallType.DEFAULT)
-                                else viewModel.open()
-                            },
-                            elevation = FloatingActionButtonDefaults.elevation(
-                                defaultElevation = 0.dp,
-                                pressedElevation = 0.dp,
-                                focusedElevation = 0.dp,
-                                hoveredElevation = 0.dp,
-                            )
-                        )
-                    }
-                }
             )
         }
     ) { paddingValues ->
@@ -277,16 +243,35 @@ fun PatcherScreen(
                 label = "patcherProgress"
             )
 
-            LinearWavyProgressIndicator(
-                progress = { patcherProgress },
-                modifier = Modifier.fillMaxWidth()
-            )
-
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 verticalArrangement = Arrangement.spacedBy(16.dp),
                 contentPadding = PaddingValues(16.dp)
             ) {
+                // Repatch: big status card with the progress and the install button.
+                item(key = "hero") {
+                    val currentStep = viewModel.steps.firstOrNull {
+                        it.state == State.RUNNING && it.id != StepId.ExecutePatches
+                    }?.title
+                    val skippedPatches = viewModel.steps.count {
+                        it.id is StepId.ExecutePatch && it.state == State.FAILED
+                    }
+                    PatcherHeroCard(
+                        progress = patcherProgress,
+                        succeeded = patcherSucceeded,
+                        currentStep = currentStep,
+                        skippedPatches = skippedPatches,
+                        canInstall = canInstall,
+                        installed = viewModel.installedPackageName != null,
+                        onInstallOrOpen = {
+                            if (viewModel.installedPackageName == null)
+                                if (viewModel.isDeviceRooted()) showInstallPicker = true
+                                else viewModel.install(InstallType.DEFAULT)
+                            else viewModel.open()
+                        }
+                    )
+                }
+
                 items(
                     items = steps,
                     key = { it.first }

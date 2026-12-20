@@ -645,4 +645,14 @@ Tap them for more details.</string>
         <item quantity="one">%d source</item>
         <item quantity="other">%d sources</item>
     </plurals>
+    <string name="patch_selected_count">Patch (%d selected)</string>
+    <string name="patcher_hero_running">Patching…</string>
+    <string name="patcher_hero_done">All done</string>
+    <string name="patcher_hero_done_description">Every selected patch was applied.</string>
+    <string name="patcher_hero_failed">Patching failed</string>
+    <string name="patcher_hero_failed_description">Open the failed step below to see why, or export the log.</string>
+    <plurals name="patcher_hero_skipped">
+        <item quantity="one">Done, %d patch did not work on this version and was skipped.</item>
+        <item quantity="other">Done, %d patches did not work on this version and were skipped.</item>
+    </plurals>
 </resources>

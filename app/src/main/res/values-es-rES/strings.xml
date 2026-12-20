@@ -596,4 +596,15 @@ Haz clic en los parches para ver más detalles.</string>
     <item quantity="many">%d fuentes</item>
     <item quantity="other">%d fuentes</item>
   </plurals>
+  <string name="patch_selected_count">Parchear (%d seleccionados)</string>
+  <string name="patcher_hero_running">Parcheando…</string>
+  <string name="patcher_hero_done">¡Listo!</string>
+  <string name="patcher_hero_done_description">Se aplicaron todos los parches seleccionados.</string>
+  <string name="patcher_hero_failed">El parcheo falló</string>
+  <string name="patcher_hero_failed_description">Abre el paso que falló abajo para ver por qué, o exporta el registro.</string>
+  <plurals name="patcher_hero_skipped">
+    <item quantity="one">Listo, %d parche no funcionó en esta versión y se omitió.</item>
+    <item quantity="many">Listo, %d parches no funcionaron en esta versión y se omitieron.</item>
+    <item quantity="other">Listo, %d parches no funcionaron en esta versión y se omitieron.</item>
+  </plurals>
 </resources>

@@ -4,6 +4,7 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -79,9 +80,9 @@ fun Steps(
 
     Column(
         modifier = Modifier
-            .clip(MaterialTheme.shapes.large)
+            .clip(RoundedCornerShape(24.dp))
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.surfaceContainerLow)
+            .background(MaterialTheme.colorScheme.surfaceContainer)
     ) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -93,7 +94,10 @@ fun Steps(
         ) {
             StepIcon(state = state, size = 24.dp)
 
-            Text(stringResource(category.displayName))
+            Text(
+                stringResource(category.displayName),
+                style = MaterialTheme.typography.titleMedium
+            )
 
             Spacer(modifier = Modifier.weight(1f))
 

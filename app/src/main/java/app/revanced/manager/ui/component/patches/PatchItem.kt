@@ -19,6 +19,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -65,6 +67,15 @@ fun PatchItem(
         }
     }
 
+    // Repatch: each patch is a rounded card that is tinted while selected.
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = if (selected && !readOnly) MaterialTheme.colorScheme.secondaryContainer
+        else MaterialTheme.colorScheme.surfaceContainer,
+        modifier = Modifier
+            .padding(horizontal = 12.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(20.dp))
+    ) {
     ListItem(
         modifier = Modifier
             .let { if (!compatible) it.alpha(0.5f) else it }
@@ -77,7 +88,13 @@ fun PatchItem(
                 enabled = compatible && !readOnly
             )
         },
-        headlineContent = { Text(patch.name) },
+        headlineContent = {
+            Text(
+                patch.name,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Medium
+            )
+        },
         supportingContent = {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 patch.description?.let { Text(it) }
@@ -119,4 +136,5 @@ fun PatchItem(
         },
         colors = transparentListItemColors
     )
+    }
 }
