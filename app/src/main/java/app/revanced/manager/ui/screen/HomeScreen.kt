@@ -1,5 +1,6 @@
 package app.revanced.manager.ui.screen
 
+import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -50,29 +51,19 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.revanced.manager.R
 import app.revanced.manager.domain.repository.PatchBundleRepository
+import app.revanced.manager.ui.component.AppIcon
+import app.revanced.manager.util.friendlyAppName
+import app.revanced.manager.util.knownAppName
 import org.koin.compose.koinInject
 
 private const val YOUTUBE = "com.google.android.youtube"
-
-/** Friendly names for apps that are commonly patched. Anything else falls back to its label or package name. */
-private val knownAppNames = mapOf(
-    YOUTUBE to "YouTube",
-    "com.google.android.apps.youtube.music" to "YouTube Music",
-    "com.reddit.frontpage" to "Reddit",
-    "com.zhiliaoapp.musically" to "TikTok",
-    "com.instagram.android" to "Instagram",
-    "com.spotify.music" to "Spotify",
-    "com.twitter.android" to "X",
-    "com.google.android.apps.photos" to "Google Photos",
-    "tv.twitch.android.app" to "Twitch",
-    "com.duolingo" to "Duolingo",
-)
 
 private data class PatchableApp(
     val packageName: String,
     val name: String,
     val patchCount: Int,
     val suggestedVersion: String?,
+    val packageInfo: PackageInfo?,
 )
 
 /**
@@ -101,9 +92,10 @@ fun HomeScreen(
             .map { (pkg, count) ->
                 PatchableApp(
                     packageName = pkg,
-                    name = knownAppNames[pkg] ?: context.appLabel(pkg),
+                    name = knownAppName(pkg) ?: context.appLabel(pkg),
                     patchCount = count,
                     suggestedVersion = suggestedVersions[pkg],
+                    packageInfo = context.packageInfoOrNull(pkg),
                 )
             }
             .sortedByDescending { it.patchCount }
@@ -111,7 +103,7 @@ fun HomeScreen(
     val totalPatches = remember(bundleInfo) { bundleInfo.values.sumOf { it.patches.size } }
 
     val hero = apps.firstOrNull { it.packageName == YOUTUBE }
-        ?: PatchableApp(YOUTUBE, "YouTube", 0, null)
+        ?: PatchableApp(YOUTUBE, "YouTube", 0, null, null)
     val others = apps.filter { it.packageName != YOUTUBE }.take(6)
 
     LazyColumn(
@@ -189,8 +181,8 @@ private fun HeroCard(app: PatchableApp, enabled: Boolean, onClick: () -> Unit) {
     ) {
         Column(Modifier.padding(24.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                LetterAvatar(
-                    name = app.name,
+                AppAvatar(
+                    app = app,
                     size = 56,
                     container = MaterialTheme.colorScheme.primary,
                     content = MaterialTheme.colorScheme.onPrimary
@@ -313,8 +305,8 @@ private fun AppRow(app: PatchableApp, onClick: () -> Unit) {
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            LetterAvatar(
-                name = app.name,
+            AppAvatar(
+                app = app,
                 size = 40,
                 container = MaterialTheme.colorScheme.secondaryContainer,
                 content = MaterialTheme.colorScheme.onSecondaryContainer
@@ -354,6 +346,20 @@ private fun SectionTitle(text: String) {
     )
 }
 
+/** The real app icon when the app is installed, otherwise its first letter. */
+@Composable
+private fun AppAvatar(app: PatchableApp, size: Int, container: Color, content: Color) {
+    if (app.packageInfo != null) {
+        AppIcon(
+            packageInfo = app.packageInfo,
+            contentDescription = null,
+            modifier = Modifier.size(size.dp)
+        )
+    } else {
+        LetterAvatar(app.name, size, container, content)
+    }
+}
+
 @Composable
 private fun LetterAvatar(name: String, size: Int, container: Color, content: Color) {
     Box(
@@ -381,5 +387,11 @@ private fun PatchableApp.details(): String {
 private fun android.content.Context.appLabel(packageName: String): String = try {
     packageManager.getApplicationLabel(packageManager.getApplicationInfo(packageName, 0)).toString()
 } catch (_: PackageManager.NameNotFoundException) {
-    packageName.substringAfterLast('.').replaceFirstChar { it.uppercase() }
+    friendlyAppName(packageName)
+}
+
+private fun android.content.Context.packageInfoOrNull(packageName: String): PackageInfo? = try {
+    packageManager.getPackageInfo(packageName, 0)
+} catch (_: PackageManager.NameNotFoundException) {
+    null
 }

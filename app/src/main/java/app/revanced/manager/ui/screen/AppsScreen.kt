@@ -50,6 +50,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.revanced.manager.R
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Surface
+import androidx.compose.ui.draw.clip
+import app.revanced.manager.util.friendlyAppName
 import app.revanced.manager.data.room.apps.installed.InstalledApp
 import app.revanced.manager.ui.component.AppIcon
 import app.revanced.manager.ui.component.AppLabel
@@ -246,6 +250,13 @@ fun AppsScreen(
             val allPatchableApps = patchable.filter { it.packageName !in patchedPackageNames }
 
             item(key = "PATCHABLE_STORAGE") {
+                Surface(
+                    shape = RoundedCornerShape(20.dp),
+                    color = MaterialTheme.colorScheme.secondaryContainer,
+                    modifier = Modifier
+                        .padding(horizontal = 16.dp, vertical = 8.dp)
+                        .clip(RoundedCornerShape(20.dp))
+                ) {
                 ListItem(
                     modifier = Modifier.clickable {
                         try {
@@ -267,6 +278,7 @@ fun AppsScreen(
                     },
                     colors = transparentListItemColors
                 )
+                }
             }
 
             appItems(
@@ -401,13 +413,21 @@ private fun AppItem(
     patchCount: Int? = null,
     suggestedVersion: String? = null,
 ) {
+    // Repatch: each app is a rounded card, like on the home page.
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = MaterialTheme.colorScheme.surfaceContainer,
+        modifier = modifier
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(20.dp))
+    ) {
     ListItem(
-        modifier = modifier.combinedClickable(onClick = onClick, onLongClick = onLongClick),
+        modifier = Modifier.combinedClickable(onClick = onClick, onLongClick = onLongClick),
         leadingContent = {
             AppIcon(
                 packageInfo = packageInfo,
                 contentDescription = null,
-                modifier = Modifier.size(36.dp)
+                modifier = Modifier.size(40.dp)
             )
         },
         headlineContent = {
@@ -423,7 +443,11 @@ private fun AppItem(
                         tint = MaterialTheme.colorScheme.primary
                     )
                 }
-                AppLabel(packageInfo, defaultText = packageName)
+                AppLabel(
+                    packageInfo,
+                    defaultText = friendlyAppName(packageName),
+                    style = MaterialTheme.typography.titleMedium
+                )
             }
         },
         supportingContent = {
@@ -445,8 +469,15 @@ private fun AppItem(
             } ?: Text(packageName)
         },
         trailingContent = if (packageInfo == null) {
-            { Text(stringResource(R.string.not_installed)) }
+            {
+                Text(
+                    stringResource(R.string.not_installed),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
         } else null,
         colors = transparentListItemColors
     )
+    }
 }
